@@ -1,0 +1,306 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1050" height="556"
+     viewBox="0 0 1050 556"
+     role="img"
+     aria-label="Omkar Jadiya animated white cyber profile card">
+
+  <title>Omkar Jadiya - White Mode Developer Profile</title>
+
+  <defs>
+    <linearGradient id="cyberGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="50%" stop-color="#8250df"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+
+    <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="121" width="1048" height="434" rx="9"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .frame {
+      fill: none;
+      stroke: url(#cyberGradient);
+      stroke-width: 1.6;
+      stroke-dasharray: 16 6;
+      filter: url(#neonGlow);
+      animation: borderFlow 7s linear infinite,
+                 borderPulse 3s ease-in-out infinite;
+    }
+
+    .banner {
+      animation: bannerPulse 3s ease-in-out infinite;
+    }
+
+    .portrait {
+      animation: portraitReveal 2s ease-out both;
+    }
+
+    .profile {
+      animation: profileReveal 1.6s ease-out .4s both;
+    }
+
+    .scanline {
+      animation: scanMove 7s linear infinite;
+      opacity: .12;
+    }
+
+    .cursor {
+      animation: cursorBlink 1s steps(2,end) infinite;
+    }
+
+    .tagline {
+      animation: taglineGlow 2.5s ease-in-out infinite;
+      filter: url(#neonGlow);
+    }
+
+    @keyframes borderFlow {
+      to { stroke-dashoffset: -176; }
+    }
+
+    @keyframes borderPulse {
+      0%, 100% { opacity: .55; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes bannerPulse {
+      0%, 100% { opacity: .85; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes portraitReveal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes profileReveal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes scanMove {
+      from { transform: translateY(0); }
+      to { transform: translateY(440px); }
+    }
+
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes taglineGlow {
+      0%, 100% { opacity: .7; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .frame, .banner, .portrait, .profile,
+      .scanline, .cursor, .tagline {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- WHITE BACKGROUND -->
+  <rect width="1050" height="556" fill="#ffffff"/>
+
+  <!-- ORIGINAL OMKAR ASCII BANNER -->
+  <g class="banner"
+     fill="#24292f"
+     font-family="Consolas, Menlo, monospace"
+     font-size="8.7"
+     text-anchor="middle">
+
+    <text x="525" y="14" xml:space="preserve">╔══════════════════════════════════════════════════════════════════╗</text>
+    <text x="525" y="24.5" xml:space="preserve">║  ██████╗ ███╗   ███╗██╗  ██╗ █████╗ ██████╗                     ║</text>
+    <text x="525" y="35" xml:space="preserve">║ ██╔═══██╗████╗ ████║██║ ██╔╝██╔══██╗██╔══██╗                    ║</text>
+    <text x="525" y="45.5" xml:space="preserve">║ ██║   ██║██╔████╔██║█████╔╝ ███████║██████╔╝                    ║</text>
+    <text x="525" y="56" xml:space="preserve">║ ██║   ██║██║╚██╔╝██║██╔═██╗ ██╔══██║██╔══██╗                    ║</text>
+    <text x="525" y="66.5" xml:space="preserve">║ ╚██████╔╝██║ ╚═╝ ██║██║  ██╗██║  ██║██║  ██║                    ║</text>
+    <text x="525" y="77" xml:space="preserve">║  ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  JADIYA            ║</text>
+    <text x="525" y="87.5" xml:space="preserve">╠══════════════════════════════════════════════════════════════════╣</text>
+    <text x="525" y="98" xml:space="preserve">║  SOFTWARE ENGINEER · BITS PILANI · BUILD. UNDERSTAND. IMPROVE.   ║</text>
+    <text x="525" y="108.5" xml:space="preserve">╚══════════════════════════════════════════════════════════════════╝</text>
+  </g>
+
+  <!-- PROFILE CARD -->
+  <rect x="1" y="121" width="1048" height="434"
+        rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+
+  <rect class="frame"
+        x="2" y="122" width="1046" height="432"
+        rx="9"/>
+
+  <!-- ORIGINAL ASCII PORTRAIT: 24 ORIGINAL LINES -->
+  <g class="portrait"
+     transform="translate(8 125) scale(0.66)"
+     fill="#24292f"
+     font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace"
+     font-size="16px"
+     font-weight="400">
+
+    <text x="24" y="40" xml:space="preserve">         @@=.:-:.             @</text>
+    <text x="24" y="60" xml:space="preserve">       @@#+.:=.               %@</text>
+    <text x="24" y="80" xml:space="preserve">     @@=.                      |@</text>
+    <text x="24" y="100" xml:space="preserve">    @@:.                       =@@</text>
+    <text x="24" y="120" xml:space="preserve">   @%+                         -@@@</text>
+    <text x="24" y="140" xml:space="preserve">  @+                    -=+**=  %@@</text>
+    <text x="24" y="160" xml:space="preserve">  @-                :.:*%##**#- %@@</text>
+    <text x="24" y="180" xml:space="preserve">  @=                 .:*%#%#*=+:@@</text>
+    <text x="24" y="200" xml:space="preserve">  @=         .::..:--+#%%#+--.::*%@</text>
+    <text x="24" y="220" xml:space="preserve">   @@%:     -=+-:..   .--:  . .-=+@</text>
+    <text x="24" y="240" xml:space="preserve">     @%+    ==-...:   -:: :+   =**@</text>
+    <text x="24" y="260" xml:space="preserve">     @#=+-. -=-.=++++*=.**=+###*=*@</text>
+    <text x="24" y="280" xml:space="preserve">     @@+=-- =+*++*##*-:*#%#*****++@</text>
+    <text x="24" y="300" xml:space="preserve">      @#*--. =+*+++**=+--+=-+#%%=-@</text>
+    <text x="24" y="320" xml:space="preserve">        @*=-  :=*###+:...-:.  +* -@</text>
+    <text x="24" y="340" xml:space="preserve">          @@#   .-+*. .--==-==:. @</text>
+    <text x="24" y="360" xml:space="preserve">           @@#     :.=+=:   -.  =@</text>
+    <text x="24" y="380" xml:space="preserve">             @#        :       -@@</text>
+    <text x="24" y="400" xml:space="preserve">             @@+.             .=@@@</text>
+    <text x="24" y="420" xml:space="preserve">           @@@@%+==:.        ++%@@@@@</text>
+    <text x="24" y="440" xml:space="preserve">      @@@@@@@@@@+++==---=+*#*+@@@@@@@@@@@@@</text>
+    <text x="24" y="460" xml:space="preserve">    @@@@@@@@@@@+++++++++**#=+@@@@@@@@@@@@@@@@@@@</text>
+    <text x="24" y="480" xml:space="preserve">@@@@@@@%@@@@@@#:=*********=*@@@@@@@%@@@@@@@@@@@@</text>
+    <text x="24" y="500" xml:space="preserve">@@@@@@@%%%@@@@@.-#**#***+=%@@@@@@%%%@@@@@@@@@@@@</text>
+  </g>
+
+  <!-- PROFILE INFORMATION -->
+  <g class="profile"
+     transform="translate(0 120)"
+     font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace"
+     font-size="11">
+
+    <text x="430" y="43">
+      <tspan fill="#57606a">─</tspan>
+      <tspan fill="#0969da"> omkar1122@github </tspan>
+      <tspan fill="#d0d7de">──────────────────────────────────────</tspan>
+    </text>
+
+    <text x="430" y="63">
+      <tspan fill="#bf5700">. Name: </tspan>
+      <tspan fill="#8c959f">..............................</tspan>
+      <tspan fill="#24292f"> OMKAR JADIYA</tspan>
+    </text>
+
+    <text x="430" y="83">
+      <tspan fill="#bf5700">. Role: </tspan>
+      <tspan fill="#8c959f">..............................</tspan>
+      <tspan fill="#24292f"> SOFTWARE ENGINEER</tspan>
+    </text>
+
+    <text x="430" y="103">
+      <tspan fill="#bf5700">. Education: </tspan>
+      <tspan fill="#8c959f">........................</tspan>
+      <tspan fill="#24292f"> BITS PILANI</tspan>
+    </text>
+
+    <text x="430" y="123">
+      <tspan fill="#bf5700">. Motto: </tspan>
+      <tspan fill="#8c959f">............................</tspan>
+      <tspan fill="#24292f"> BUILD. UNDERSTAND. IMPROVE.</tspan>
+    </text>
+
+    <!-- CONTACT -->
+    <text x="430" y="163">
+      <tspan fill="#57606a">─</tspan>
+      <tspan fill="#0969da"> Contact </tspan>
+      <tspan fill="#d0d7de">────────────────────────────────────────────────</tspan>
+    </text>
+
+    <text x="430" y="183">
+      <tspan fill="#bf5700">. GitHub: </tspan>
+      <tspan fill="#8c959f">........................</tspan>
+      <tspan fill="#24292f"> github.com/omkar1122</tspan>
+    </text>
+
+    <!-- GITHUB STATS -->
+    <text x="430" y="223">
+      <tspan fill="#57606a">─</tspan>
+      <tspan fill="#0969da"> GitHub Stats </tspan>
+      <tspan fill="#d0d7de">───────────────────────────────────────────</tspan>
+    </text>
+
+    <text x="430" y="243">
+      <tspan fill="#bf5700">. Repos: </tspan>
+      <tspan fill="#8c959f">..............</tspan>
+      <tspan fill="#0969da"> 9</tspan>
+      <tspan fill="#d0d7de"> | </tspan>
+      <tspan fill="#bf5700">. Stars: </tspan>
+      <tspan fill="#8c959f">...............</tspan>
+      <tspan fill="#0969da"> 18</tspan>
+    </text>
+
+    <text x="430" y="263">
+      <tspan fill="#bf5700">. Followers: </tspan>
+      <tspan fill="#8c959f">.............</tspan>
+      <tspan fill="#0969da"> 5</tspan>
+      <tspan fill="#d0d7de"> | </tspan>
+      <tspan fill="#bf5700">. Following: </tspan>
+      <tspan fill="#8c959f">............</tspan>
+      <tspan fill="#0969da"> 39</tspan>
+    </text>
+
+    <text x="430" y="283">
+      <tspan fill="#bf5700">. Projects: </tspan>
+      <tspan fill="#8c959f">....................</tspan>
+      <tspan fill="#0969da"> 0</tspan>
+      <tspan fill="#d0d7de"> | </tspan>
+      <tspan fill="#bf5700">. Packages: </tspan>
+      <tspan fill="#0969da">0</tspan>
+    </text>
+
+    <text x="430" y="303">
+      <tspan fill="#bf5700">. Featured: </tspan>
+      <tspan fill="#8c959f">........................</tspan>
+      <tspan fill="#24292f"> BMI-Calculator</tspan>
+    </text>
+
+    <!-- ENGINEERING FOCUS -->
+    <text x="430" y="343">
+      <tspan fill="#57606a">─</tspan>
+      <tspan fill="#0969da"> Engineering Focus </tspan>
+      <tspan fill="#d0d7de">────────────────────────────────────</tspan>
+    </text>
+
+    <text x="430" y="363">
+      <tspan fill="#bf5700">. Backend: </tspan>
+      <tspan fill="#24292f">Systems &amp; Distributed Systems</tspan>
+    </text>
+
+    <text x="430" y="383">
+      <tspan fill="#bf5700">. AI / ML: </tspan>
+      <tspan fill="#24292f">Machine Learning &amp; GenAI</tspan>
+    </text>
+
+    <text class="tagline" x="430" y="403" fill="#1a7f37">
+      Build. Understand. Improve.
+    </text>
+  </g>
+
+  <!-- SCANLINE -->
+  <g clip-path="url(#cardClip)" pointer-events="none">
+    <rect class="scanline"
+          x="2" y="122"
+          width="1046" height="2"
+          fill="#0969da"/>
+  </g>
+
+  <!-- BLINKING CURSOR -->
+  <rect class="cursor"
+        x="625" y="151"
+        width="7" height="13"
+        rx="1"
+        fill="#0969da"/>
+
+</svg>

@@ -307,8 +307,8 @@ motto: "Build. Understand. Improve."
 </td>
 </tr>
 </table>
----
 
+<!-- <div align="center">
  <div align="center">
 
 <pre>
@@ -320,10 +320,6 @@ motto: "Build. Understand. Improve."
 <img src="https://skillicons.dev/icons?i=c,cpp,python,java,go,rust,js,ts,bash,solidity,react,nextjs,nodejs,spring,django,fastapi,graphql,postgres,mysql,mongodb,redis,sqlite,firebase,supabase,aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,nginx,jenkins,pytorch,tensorflow,opencv,sklearn,numpy,pandas,git,github,linux,cmake,postman,figma,vscode,vim&theme=dark&perline=12" />
 
 </div>
-
----
-
-<div align="center">
 
 <pre>
 ╔══════════════════════════════════════════════════════════════╗
@@ -345,8 +341,8 @@ motto: "Build. Understand. Improve."
 │  > OPEN TO:  Internships · OSS Collab · Research · Builds   │
 │  > PING ME:  Always curious. Always learning.               │
 │  > MOTTO:    Build. Understand. Improve.             [EOF]  │
-└─────────────────────────────────────────────────────────────┘
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+└─────────────────────────────────────────────────────────────┘ -->
+<!-- <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" /> -->
 </pre>
 
 </div>

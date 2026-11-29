@@ -23,104 +23,6 @@
 <img src="https://komarev.com/ghpvc/?username=omkar1122&style=flat-square&color=39FF14&label=VISITORS&labelColor=0a0a0a" />
 
 </div>
-
----
-<table>
-<tr>
-<td width="40%" valign="top">
-
-<pre>
-
-  
-╔───────────────────────────────────────────────────────────────╗
-│  █▀▀█ █▀▀▀ █▀▀▀ █                                             │
-│  █──█ █──█ █──█ ▀                                             │
-│  ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ █                                             │
-╠───────────────────────────────────────────────────────────────╣
-│                                                               │
-│        101010101010101010101010101010101010101010101010       |
-│        10101010%%%=.:-:.               *@10101010101010       |
-│        1010#@###+.  .                  .@10101010101010       |
-│        @@@=##=.                        -@10101010101010       |
-│        @@@+-:.                        =%@10101010101010       |
-│        @@@*                           -@@10101010101010       |
-│        @@@+                    -=+**=  %@#1010101010101       |
-│        10@-                :.:*%##**#- %@#1010101010101       |
-│        10%=                 .:*%#%#*=+:%@*1010101010101       |
-│        10%=         .::..:--+#%%#+. .::*%+1010101010101       |
-│        10101%:     -=+-:..   .--:  . .-=+=*101010101010       |
-│        10101@%+    ==-...:   -:: :+   =**10101010101010       |
-│        10101@#=+-. -=-.=++++*=.**=+###*=*@1010101010101       |
-│        101010%+=-- =+*++*##*-:*#%#*****++@1010101010101       |
-│        10101%%#*--. =+*+++**=+--+=-+#%%=-@1010101010101       |
-│        10101010%*=-  :=*###+:...-:.  +* -@1010101010101       |
-│        10101010101%#   .-+*. .--==-==:. %@1010101010101       |
-│        10101010101%%#     :.=+=:   -.  =@@1010101010101       |
-│        101010101010@@#        :       -@@@1010101010101       |
-│        1010101010101%@+.             .=@@@1010101010101       |
-│        1010101010101@@%+==:.        ++%@@@@@10101010101       |
-│        10101010101010@@+++==---=+*#*+@@@@@@@@@@@@@10101       |
-│        1010101010101%@+++++++++**#=+@@@@@@@@@@@@@@@@@@@       |
-│        1010101010110@#:=*********=*@@@@@@@%@@@@@@@@@@@@       |
-│        101010101010@@@.-#**#***+=%@@@@@@%%%@@@@@@@@@@@@       |
-│                                                               │
-╠───────────────────────────────────────────────────────────────╣
-│  > OMKAR JADIYA                                               │
-│  > SWE IN PROGRESS                                            │
-│  > BITS PILANI                                                │
-╚───────────────────────────────────────────────────────────────╝
-
-</pre>
-
-</td>
-<td width="60%" valign="top">
-
-<pre>
-╔══════════════════════════════════════╗
-║          PLAYER_PROFILE.yml         ║
-╚══════════════════════════════════════╝
-</pre>
-
-```yaml
-entity:
-  handle: "@omkar1122"
-  class: "Software Engineer"
-  campus: "BITS Pilani"
-  timezone: "IST"
-
-specialization:
-  core: ["Software", "Backend"]
-  systems: ["Systems Programming", "Distributed Systems"]
-  intelligence: ["AI/ML", "Deep Learning", "GenAI"]
-  infrastructure: ["Cloud", "DevOps", "Platform Engineering"]
-  emerging: ["Blockchain", "FinTech", "Developer Tools"]
-
-active_quests:
-  - "Systems Engineering"
-  - "AI & Intelligent Systems"
-  - "Open Source"
-
-motto: "Build. Understand. Improve."
-```
-
-<pre>
-╔══════════════════════════════════════╗
-║        ░ GITHUB CONTROL PANEL ░      ║
-╚══════════════════════════════════════╝
-</pre>
-
-<p align="center">
-<a href="https://github.com/omkar1122"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide_title=true&hide=issues" /></a>
-<a href="https://github.com/omkar1122"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&hide_title=true" /></a>
-</p>
-
-<p align="center">
-<img width="90%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
-</p>
-
-</td>
-</tr>
-</table>
 ---
 
 <table>
@@ -203,8 +105,8 @@ motto: "Build. Understand. Improve."
 </pre>
 
 <p align="center">
-<img width="47%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide_title=true&hide=issues" />
-<img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&hide_title=true" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide_title=true&hide=issues" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&hide_title=true" />
 </p>
 
 <p align="center">

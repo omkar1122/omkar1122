@@ -143,10 +143,10 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 <!--
   OMKAR.SYS
   Terminal-inspired GitHub profile
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 -->
 
 
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 <!-- OMKAR JADIYA // GITHUB PROFILE README -->
 <!-- ████████████████████████████████████████ -->
 
@@ -159,7 +159,7 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 ║ ██║   ██║██╔████╔██║█████╔╝ ███████║██████╔╝                    ║
 ║ ██║   ██║██║╚██╔╝██║██╔═██╗ ██╔══██║██╔══██╗                    ║
 ║ ╚██████╔╝██║ ╚═╝ ██║██║  ██╗██║  ██║██║  ██║                    ║
-║  ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  JADIYA           ║
+║  ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  JADIYA            ║
 ╠══════════════════════════════════════════════════════════════════╣
 ║  SOFTWARE ENGINEER · BITS PILANI · BUILD. UNDERSTAND. IMPROVE.   ║
 ╚══════════════════════════════════════════════════════════════════╝
@@ -238,9 +238,11 @@ entity:
   timezone: "IST (UTC+5:30)"
 
 specialization:
-  primary: ["Backend", "Distributed Systems"]
-  secondary: ["AI/ML", "Systems Programming"]
-  infrastructure: ["Cloud", "DevOps", "Open Source"]
+  core: ["Software Engineering", "Backend Engineering"]
+  systems: ["Systems Programming", "Distributed Systems", "Computer Architecture"]
+  intelligence: ["AI/ML", "Deep Learning", "Generative AI"]
+  infrastructure: ["Cloud Computing", "DevOps", "Platform Engineering"]
+  emerging: ["Blockchain", "FinTech", "Developer Tools"]i mean this one
 
 active_quests:
   - "[▓▓▓▓▓▓▓▓░░] OSS Contributions"

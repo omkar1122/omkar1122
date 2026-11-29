@@ -34,7 +34,7 @@ Always curious, always learning, and looking to build things that are genuinely 
 <td width="38%" valign="top">
 
 <!-- Replace this with your ASCII portrait -->
-<pre>@@@@@@@@@@%%%+=*###%#+==-:..---#%#+@**%#-*=
+<pre style="color: #c9d1d9; background-color: #101010;">@@@@@@@@@@%%%+=*###%#+==-:..---#%#+@**%#-*=
 @@@%%%##%%%=.:-:.               *@#@%#@@=%**@@+%
 @@@-#@###+.  .                  .@##@#@%*@#*@@+%
 @@@=##=.                        -@#%@#@%*@%#@@*%

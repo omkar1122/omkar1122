@@ -25,7 +25,8 @@ I like learning by building, experimenting with new technologies, breaking thing
 Always curious, always learning, and looking to build things that are genuinely useful.
 -->
 
-
+<!-- Replace this with your ASCII portrait -->
+<!--
 
 # omkar@github:~$
 
@@ -33,7 +34,6 @@ Always curious, always learning, and looking to build things that are genuinely 
 <tr>
 <td width="38%" valign="top">
 
-<!-- Replace this with your ASCII portrait -->
 <pre>
 101010101010101010101010101010101010101010101010
 10101010%%%=.:-:.               *@10101010101010
@@ -138,4 +138,223 @@ $ echo "Always curious. Always building."
 ---
 [![](https://komarev.com/ghpvc/?username=omkar1122&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Proudly created with GPRM ( https://gprm.itsvg.in ) 
+-->
+<!--
+  OMKAR.SYS
+  Terminal-inspired GitHub profile
+-->
+
+<div align="center">
+
+<sub>◈ SYSTEM PROFILE &nbsp; / &nbsp; DEVELOPER ENVIRONMENT &nbsp; / &nbsp; 2026</sub>
+
+# `omkar@github`
+
+<sub>Computer Science · Systems Engineering · Artificial Intelligence</sub>
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="40%" valign="middle" align="center">
+
+<!-- YOUR ORIGINAL ASCII PORTRAIT -->
+<pre>
+101010101010101010101010101010101010101010101010
+10101010%%%=.:-:.               *@10101010101010
+1010#@###+.  .                  .@10101010101010
+@@@=##=.                        -@10101010101010
+@@@+-:.                        =%@10101010101010
+@@@*                           -@@10101010101010
+@@@+                    -=+**=  %@#1010101010101
+10@-                :.:*%##**#- %@#1010101010101
+10%=                 .:*%#%#*=+:%@*1010101010101
+10%=         .::..:--+#%%#+. .::*%+1010101010101
+10101%:     -=+-:..   .--:  . .-=+=*101010101010
+10101@%+    ==-...:   -:: :+   =**10101010101010
+10101@#=+-. -=-.=++++*=.**=+###*=*@1010101010101
+101010%+=-- =+*++*##*-:*#%#*****++@1010101010101
+10101%%#*--. =+*+++**=+--+=-+#%%=-@1010101010101
+10101010%*=-  :=*###+:...-:.  +* -@1010101010101
+10101010101%#   .-+*. .--==-==:. %@1010101010101
+10101010101%%#     :.=+=:   -.  =@@1010101010101
+101010101010@@#        :       -@@@1010101010101
+1010101010101%@+.             .=@@@1010101010101
+1010101010101@@%+==:.        ++%@@@@@10101010101
+10101010101010@@+++==---=+*#*+@@@@@@@@@@@@@10101
+1010101010101%@+++++++++**#=+@@@@@@@@@@@@@@@@@@@
+1010101010110@#:=*********=*@@@@@@@%@@@@@@@@@@@@
+101010101010@@@.-#**#***+=%@@@@@@%%%@@@@@@@@@@@@
+</pre>
+
+</td>
+<td width="60%" valign="middle">
+
+```yaml
+user:       Omkar Jadiya
+hostname:   github.com/omkar1122
+education:  BITS Pilani
+domain:     Computer Science
+status:     Learning & Building
+
+focus:
+  - Systems Engineering
+  - Artificial Intelligence
+  - Distributed Systems
+  - Cybersecurity
+  - Cloud Infrastructure
+  - Software Engineering
+
+philosophy: Learn by building.
+```
+
+</td>
+</tr>
+</table>
+
+### `01 / whoami`
+
+Computer Science student at **BITS Pilani**, curious about how technology works and how different fields connect — from systems engineering and artificial intelligence to economics and emerging technologies.
+
+I enjoy understanding things from the ground up, experimenting with technologies, building software, and figuring out how complex systems work.
+
+Always curious. Always learning. Always building.
+
+### `02 / environment`
+
+<details>
+<summary><b>▸ Programming languages</b></summary>
+
+`Python` `Java` `C` `C++` `JavaScript` `TypeScript` `Rust` `Go` `Solidity` `Bash`
+
+</details>
+
+<details>
+<summary><b>▸ Web & backend engineering</b></summary>
+
+`React` `Next.js` `Node.js` `Express` `FastAPI` `Django` `Spring Boot` `GraphQL`
+
+</details>
+
+<details>
+<summary><b>▸ Databases & storage</b></summary>
+
+`PostgreSQL` `MySQL` `MongoDB` `Redis` `SQLite` `DynamoDB` `Cassandra` `Neo4j` `InfluxDB`
+
+</details>
+
+<details>
+<summary><b>▸ Infrastructure & cloud</b></summary>
+
+`AWS` `GCP` `Cloudflare` `Docker` `Kubernetes` `Terraform` `Ansible` `Nginx`
+
+</details>
+
+<details>
+<summary><b>▸ Data engineering</b></summary>
+
+`Kafka` `Spark` `Flink` `Hadoop` `Hive` `Airflow`
+
+</details>
+
+<details>
+<summary><b>▸ AI / ML</b></summary>
+
+`PyTorch` `TensorFlow` `Keras` `Scikit-learn` `NumPy` `Pandas` `CUDA`
+
+</details>
+
+<details>
+<summary><b>▸ Testing & automation</b></summary>
+
+`Vitest` `Playwright` `Selenium` `GitHub Actions` `Jenkins` `Postman`
+
+</details>
+
+### `03 / research`
+
+```text
+SYSTEMS
+  Operating Systems · Networking · Compilers
+  Distributed Computing · Computer Architecture
+
+INTELLIGENCE
+  Machine Learning · Deep Learning · LLMs
+  Generative AI · Agentic Systems
+
+INFRASTRUCTURE
+  Cloud Architecture · DevOps · Data Engineering
+  Storage Systems · High Performance Computing
+
+EMERGING TECHNOLOGIES
+  Robotics · Blockchain · Embedded Systems
+  Edge Computing · Autonomous Systems
+
+INTERDISCIPLINARY
+  Economics · Complex Systems · Decision Theory
+```
+
+### `04 / current-process`
+
+```bash
+$ cat /proc/current_status
+```
+
+```text
+[learning]   Advanced Systems Engineering
+[exploring]  Intelligent Systems & AI
+[building]   Software & Backend Projects
+[research]   Distributed Architecture
+```
+
+### `05 / repositories`
+
+```bash
+$ ls -la ~/projects
+```
+
+| Repository | Description |
+|---|---|
+| Healthify | Health and fitness application |
+| Blockchain Experiments | Exploring blockchain architecture |
+| AI Applications | Intelligent software experiments |
+| Developer Projects | Programming and engineering experiments |
+
+[→ Browse all repositories](https://github.com/omkar1122?tab=repositories)
+
+### `06 / system-monitor`
+
+<div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=omkar1122&theme=tokyonight&hide_border=true&show_icons=true" width="49%" />
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=omkar1122&theme=tokyonight&hide_border=true&layout=compact" width="49%" />
+
+<img src="https://streak-stats.demolab.com/?user=omkar1122&theme=tokyonight&hide_border=true" width="75%" />
+
+</div>
+
+### `07 / network`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-omkar1122-7aa2f7?style=flat-square&logo=github&logoColor=white)](https://github.com/omkar1122)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7aa2f7?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-jadiya-b92113336/)
+[![Discord](https://img.shields.io/badge/Discord-Connect-bb9af7?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/3NPzakMrk)
+
+</div>
+
+---
+
+<div align="center">
+
+```bash
+$ echo "Understand deeply. Build thoughtfully. Explore endlessly."
+```
+
+<sub>◈ END OF TRANSMISSION &nbsp; · &nbsp; OMKAR.SYS</sub>
+
+</div>

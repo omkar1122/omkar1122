@@ -17,7 +17,13 @@ Here are some ideas to get you started:
 
 
 # 💫 About Me:
-Computer Science student at **BITS Pilani** exploring the intersection of systems engineering, artificial intelligence, emerging technologies, and economics.<br><br>Interested in understanding how complex systems work — from low-level computing and distributed architectures to intelligent software, scalable infrastructure, and autonomous systems.<br><br>I enjoy exploring ideas, building software, experimenting with technologies, and connecting concepts across disciplines. Particularly interested in AI/ML, distributed systems, cybersecurity, cloud infrastructure, systems programming, product engineering, and the principles behind scalable, reliable software.<br><br>Driven by curiosity, first principles thinking, and the pursuit of building technology that creates meaningful real-world impact.
+Computer Science student at **BITS Pilani**, curious about how technology works and how different fields connect — from systems engineering and artificial intelligence to economics and emerging technologies.
+
+I enjoy understanding things from the ground up, exploring how complex systems work, and figuring out how to build better solutions. My interests range from low-level computing and distributed systems to AI/ML, cybersecurity, cloud infrastructure, and software engineering.
+
+I like learning by building, experimenting with new technologies, breaking things, and figuring out how they work. I'm also interested in ideas beyond computer science, especially economics, decision-making, and the way technology shapes the world around us.
+
+Always curious, always learning, and looking to build things that are genuinely useful.
 
 
 ## 🌐 Socials:

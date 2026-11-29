@@ -143,25 +143,26 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 <!--
   OMKAR.SYS
   Terminal-inspired GitHub profile
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 -->
 
-# `root@omkar:~# whoami`
+# `C:\OMKAR\PROFILE>`
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&width=650&lines=OMKAR+JADIYA;COMPUTER+SCIENCE+STUDENT;BUILDING+THINGS+BELOW+THE+SURFACE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=22&duration=3000&pause=1000&color=356859&center=true&vCenter=true&width=650&lines=OMKAR+JADIYA;SOFTWARE+ENGINEERING;OPEN+SOURCE+%2F+SYSTEMS+%2F+AI" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F5FF?style=for-the-badge&labelColor=090014" />
-  <img src="https://img.shields.io/badge/USER-OMKAR-FF00A8?style=for-the-badge&labelColor=090014" />
-  <img src="https://img.shields.io/badge/LOCATION-BITS_PILANI-9D4EDD?style=for-the-badge&labelColor=090014" />
+  <img src="https://img.shields.io/badge/WORKSTATION-ONLINE-356859?style=for-the-badge&labelColor=F3EBD7" />
+  <img src="https://img.shields.io/badge/USER-OMKAR-AD7138?style=for-the-badge&labelColor=F3EBD7" />
+  <img src="https://img.shields.io/badge/EDUCATION-BITS_PILANI-356859?style=for-the-badge&labelColor=F3EBD7" />
 </p>
 
 ---
 
 <table>
 <tr>
-<td width="42%" valign="middle">
+<td width="40%" valign="middle">
 
 <pre>
 101010101010101010101010101010101010101010101010
@@ -192,220 +193,296 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 </pre>
 
 </td>
-<td width="58%" valign="middle">
+<td width="60%" valign="middle">
 
-### `// SYSTEM PROFILE`
+### `SYSTEM INFORMATION`
 
 ```yaml
-user:
-  name: Omkar Jadiya
-  alias: omkar
-  role: Computer Science Student
-  institution: BITS Pilani
+name: Omkar Jadiya
+role: Computer Science Student
+institution: BITS Pilani
+
+focus:
+  - Software Engineering
+  - Backend & Distributed Systems
+  - Artificial Intelligence
+  - Systems Programming
+  - Cloud & Infrastructure
 
 interests:
-  - Systems Engineering
-  - Artificial Intelligence
-  - Distributed Systems
-  - Cybersecurity
-  - Cloud Infrastructure
-  - AI Software Engineering
-
-currently_exploring:
-  - Systems Programming
-  - Intelligent Systems
-  - Scalable Architecture
+  - Open Source
+  - Developer Tools
+  - System Architecture
   - Emerging Technologies
 
-philosophy: "Learn by building."
-status: "Always learning..."
+mindset:
+  - Understand the fundamentals
+  - Build practical solutions
+  - Learn from real systems
+  - Share knowledge
 ```
 
 </td>
 </tr>
 </table>
 
----
+## `01. ABOUT`
 
-## `01 // ABOUT_ME`
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 ```console
-$ cat /etc/omkar/about.txt
+C:\OMKAR> type about.txt
 ```
 
-Exploring how things work — from low-level computing to large-scale distributed systems.
+I'm a Computer Science student interested in understanding how software works — from low-level computing and programming languages to distributed systems and AI.
 
-Interested in connecting computer science with economics, complex systems, and emerging technologies.
+I enjoy exploring unfamiliar technologies, understanding existing codebases, building practical projects and learning how engineering decisions affect real-world systems.
 
-Learning, experimenting, building, and occasionally breaking things to understand them better.
+I believe good engineering is not just about writing code. It's about solving problems, making systems understandable, collaborating with others and building things that can be maintained.
 
-```bash
-$ echo "Always curious. Always learning. Always building."
+**Always curious. Always learning. Always building.**
+
+---
+
+## `02. ENGINEERING TOOLBOX`
+
+<details open>
+<summary><b>[01] PROGRAMMING LANGUAGES</b></summary>
+<br/>
+
+![C](https://img.shields.io/badge/C-356859?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-356859?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-356859?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-356859?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-356859?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-356859?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-356859?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-356859?style=flat-square&logo=rust&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-356859?style=flat-square&logo=solidity&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-356859?style=flat-square&logo=gnubash&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>[02] BACKEND & APPLICATION ENGINEERING</b></summary>
+<br/>
+
+![Node.js](https://img.shields.io/badge/Node.js-AD7138?style=flat-square&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-AD7138?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-AD7138?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-AD7138?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-AD7138?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-AD7138?style=flat-square&logo=react&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-AD7138?style=flat-square&logo=electron&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-AD7138?style=flat-square&logo=tauri&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-AD7138?style=flat-square&logo=vite&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-AD7138?style=flat-square&logo=graphql&logoColor=white)
+![tRPC](https://img.shields.io/badge/tRPC-AD7138?style=flat-square&logo=trpc&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>[03] DATABASES & DATA SYSTEMS</b></summary>
+<br/>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-356859?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-356859?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-356859?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-356859?style=flat-square&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-356859?style=flat-square&logo=sqlite&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-356859?style=flat-square&logo=amazondynamodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-356859?style=flat-square&logo=neo4j&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-356859?style=flat-square&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-356859?style=flat-square&logo=supabase&logoColor=white)
+![Cassandra](https://img.shields.io/badge/Cassandra-356859?style=flat-square&logo=apachecassandra&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-356859?style=flat-square&logo=influxdb&logoColor=white)
+![CockroachDB](https://img.shields.io/badge/CockroachDB-356859?style=flat-square&logo=cockroachlabs&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>[04] CLOUD, DEVOPS & INFRASTRUCTURE</b></summary>
+<br/>
+
+![AWS](https://img.shields.io/badge/AWS-AD7138?style=flat-square&logo=amazonaws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-AD7138?style=flat-square&logo=googlecloud&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-AD7138?style=flat-square&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-AD7138?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-AD7138?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-AD7138?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-AD7138?style=flat-square&logo=ansible&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-AD7138?style=flat-square&logo=nginx&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-AD7138?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-AD7138?style=flat-square&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-AD7138?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-AD7138?style=flat-square&logo=grafana&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>[05] AI, ML & DATA ENGINEERING</b></summary>
+<br/>
+
+![PyTorch](https://img.shields.io/badge/PyTorch-356859?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-356859?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-356859?style=flat-square&logo=keras&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-356859?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-356859?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-356859?style=flat-square&logo=pandas&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Spark-356859?style=flat-square&logo=apachespark&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-356859?style=flat-square&logo=apachekafka&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-356859?style=flat-square&logo=apacheairflow&logoColor=white)
+![Flink](https://img.shields.io/badge/Flink-356859?style=flat-square&logo=apacheflink&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-356859?style=flat-square&logo=nvidia&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-356859?style=flat-square&logo=opencv&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>[06] TESTING, TOOLING & DEVELOPER EXPERIENCE</b></summary>
+<br/>
+
+![Git](https://img.shields.io/badge/Git-AD7138?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-AD7138?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-AD7138?style=flat-square&logo=postman&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-AD7138?style=flat-square&logo=playwright&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-AD7138?style=flat-square&logo=vitest&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-AD7138?style=flat-square&logo=selenium&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-AD7138?style=flat-square&logo=cmake&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-AD7138?style=flat-square&logo=apachemaven&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-AD7138?style=flat-square&logo=figma&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-AD7138?style=flat-square&logo=jira&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-AD7138?style=flat-square&logo=notion&logoColor=white)
+
+</details>
+
+---
+
+## `03. ENGINEERING PRACTICES`
+
+```text
++--------------------------------------------------+
+|              ENGINEERING CHECKLIST               |
++--------------------------------------------------+
+| [x] Understand the problem before coding         |
+| [x] Break complex problems into smaller units    |
+| [x] Think about architecture and trade-offs      |
+| [x] Keep code readable and maintainable          |
+| [x] Learn from debugging and failure              |
+| [x] Document decisions and important workflows   |
+| [x] Value collaboration and knowledge sharing     |
++--------------------------------------------------+
+```
+
+Areas I focus on improving:
+
+- **Software design:** modularity, abstraction, SOLID principles, design patterns and clean architecture.
+- **Backend engineering:** APIs, databases, authentication, caching and distributed systems.
+- **Reliability:** testing, error handling, observability and performance.
+- **Infrastructure:** Linux, containers, CI/CD, cloud and deployment.
+- **Security:** secure coding, dependency management and threat awareness.
+
+---
+
+## `04. OPEN SOURCE`
+
+I want to contribute to projects that solve real engineering problems and help developers build better software.
+
+My open-source contribution interests:
+
+- Understanding existing repositories and codebases.
+- Fixing bugs and improving existing functionality.
+- Writing tests and improving test coverage.
+- Improving documentation and developer onboarding.
+- Building examples, tooling and automation.
+- Reviewing code and participating in technical discussions.
+
+```console
+C:\OMKAR\OPEN_SOURCE> git status
+
+Interested in:
+  [ ] Good first issues
+  [ ] Bug fixes
+  [ ] Documentation
+  [ ] Tests & quality
+  [ ] Developer tooling
+  [ ] Feature contributions
 ```
 
 ---
 
-## `02 // TECHNOLOGY_MATRIX`
+## `05. PROJECTS & BUILDING`
 
-<p>
-  <img src="https://img.shields.io/badge/01_PROGRAMMING-FF00A8?style=flat-square&labelColor=090014" />
-</p>
+I enjoy building projects that help me understand real engineering concepts.
 
-![C](https://img.shields.io/badge/C-00F5FF?style=flat-square&logo=c&logoColor=00F5FF&labelColor=090014)
-![C++](https://img.shields.io/badge/C%2B%2B-00F5FF?style=flat-square&logo=cplusplus&logoColor=00F5FF&labelColor=090014)
-![Python](https://img.shields.io/badge/Python-00F5FF?style=flat-square&logo=python&logoColor=00F5FF&labelColor=090014)
-![Java](https://img.shields.io/badge/Java-00F5FF?style=flat-square&logo=openjdk&logoColor=00F5FF&labelColor=090014)
-![Go](https://img.shields.io/badge/Go-00F5FF?style=flat-square&logo=go&logoColor=00F5FF&labelColor=090014)
-![Rust](https://img.shields.io/badge/Rust-00F5FF?style=flat-square&logo=rust&logoColor=00F5FF&labelColor=090014)
-![TypeScript](https://img.shields.io/badge/TypeScript-00F5FF?style=flat-square&logo=typescript&logoColor=00F5FF&labelColor=090014)
-![Bash](https://img.shields.io/badge/Bash-00F5FF?style=flat-square&logo=gnubash&logoColor=00F5FF&labelColor=090014)
-![Solidity](https://img.shields.io/badge/Solidity-00F5FF?style=flat-square&logo=solidity&logoColor=00F5FF&labelColor=090014)
+Some areas I explore:
 
-<p>
-  <img src="https://img.shields.io/badge/02_WEB_&_BACKEND-9D4EDD?style=flat-square&labelColor=090014" />
-</p>
+| Area | Engineering focus |
+|---|---|
+| Backend systems | APIs, databases, authentication |
+| Distributed systems | Messaging, caching, scalability |
+| AI applications | LLMs, RAG, intelligent workflows |
+| Developer tools | Automation, CLI tools, productivity |
+| Systems programming | Memory, concurrency, performance |
+| Cloud infrastructure | Containers, deployment, monitoring |
 
-![React](https://img.shields.io/badge/React-9D4EDD?style=flat-square&logo=react&logoColor=9D4EDD&labelColor=090014)
-![React Native](https://img.shields.io/badge/React_Native-9D4EDD?style=flat-square&logo=react&logoColor=9D4EDD&labelColor=090014)
-![Next.js](https://img.shields.io/badge/Next.js-9D4EDD?style=flat-square&logo=nextdotjs&logoColor=9D4EDD&labelColor=090014)
-![Node.js](https://img.shields.io/badge/Node.js-9D4EDD?style=flat-square&logo=nodedotjs&logoColor=9D4EDD&labelColor=090014)
-![Django](https://img.shields.io/badge/Django-9D4EDD?style=flat-square&logo=django&logoColor=9D4EDD&labelColor=090014)
-![FastAPI](https://img.shields.io/badge/FastAPI-9D4EDD?style=flat-square&logo=fastapi&logoColor=9D4EDD&labelColor=090014)
-![Redux](https://img.shields.io/badge/Redux-9D4EDD?style=flat-square&logo=redux&logoColor=9D4EDD&labelColor=090014)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-9D4EDD?style=flat-square&logo=bootstrap&logoColor=9D4EDD&labelColor=090014)
-![Vite](https://img.shields.io/badge/Vite-9D4EDD?style=flat-square&logo=vite&logoColor=9D4EDD&labelColor=090014)
-![Electron](https://img.shields.io/badge/Electron-9D4EDD?style=flat-square&logo=electron&logoColor=9D4EDD&labelColor=090014)
-![Tauri](https://img.shields.io/badge/Tauri-9D4EDD?style=flat-square&logo=tauri&logoColor=9D4EDD&labelColor=090014)
-![tRPC](https://img.shields.io/badge/tRPC-9D4EDD?style=flat-square&logo=trpc&logoColor=9D4EDD&labelColor=090014)
-![Apollo GraphQL](https://img.shields.io/badge/Apollo_GraphQL-9D4EDD?style=flat-square&logo=apollographql&logoColor=9D4EDD&labelColor=090014)
-![Qt](https://img.shields.io/badge/Qt-9D4EDD?style=flat-square&logo=qt&logoColor=9D4EDD&labelColor=090014)
-
-<p>
-  <img src="https://img.shields.io/badge/03_DATABASES_&_STORAGE-00D68F?style=flat-square&labelColor=090014" />
-</p>
-
-![MySQL](https://img.shields.io/badge/MySQL-00D68F?style=flat-square&logo=mysql&logoColor=00D68F&labelColor=090014)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-00D68F?style=flat-square&logo=postgresql&logoColor=00D68F&labelColor=090014)
-![MongoDB](https://img.shields.io/badge/MongoDB-00D68F?style=flat-square&logo=mongodb&logoColor=00D68F&labelColor=090014)
-![Redis](https://img.shields.io/badge/Redis-00D68F?style=flat-square&logo=redis&logoColor=00D68F&labelColor=090014)
-![SQLite](https://img.shields.io/badge/SQLite-00D68F?style=flat-square&logo=sqlite&logoColor=00D68F&labelColor=090014)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-00D68F?style=flat-square&logo=amazondynamodb&logoColor=00D68F&labelColor=090014)
-![Neo4j](https://img.shields.io/badge/Neo4j-00D68F?style=flat-square&logo=neo4j&logoColor=00D68F&labelColor=090014)
-![Prisma](https://img.shields.io/badge/Prisma-00D68F?style=flat-square&logo=prisma&logoColor=00D68F&labelColor=090014)
-![Supabase](https://img.shields.io/badge/Supabase-00D68F?style=flat-square&logo=supabase&logoColor=00D68F&labelColor=090014)
-![Cassandra](https://img.shields.io/badge/Cassandra-00D68F?style=flat-square&logo=apachecassandra&logoColor=00D68F&labelColor=090014)
-![MariaDB](https://img.shields.io/badge/MariaDB-00D68F?style=flat-square&logo=mariadb&logoColor=00D68F&labelColor=090014)
-![CockroachDB](https://img.shields.io/badge/CockroachDB-00D68F?style=flat-square&logo=cockroachlabs&logoColor=00D68F&labelColor=090014)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-00D68F?style=flat-square&logo=influxdb&logoColor=00D68F&labelColor=090014)
-![Firebase](https://img.shields.io/badge/Firebase-00D68F?style=flat-square&logo=firebase&logoColor=00D68F&labelColor=090014)
-![Hibernate](https://img.shields.io/badge/Hibernate-00D68F?style=flat-square&logo=hibernate&logoColor=00D68F&labelColor=090014)
-
-<p>
-  <img src="https://img.shields.io/badge/04_CLOUD_&_INFRASTRUCTURE-FFB000?style=flat-square&labelColor=090014" />
-</p>
-
-![AWS](https://img.shields.io/badge/AWS-FFB000?style=flat-square&logo=amazonaws&logoColor=FFB000&labelColor=090014)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-FFB000?style=flat-square&logo=googlecloud&logoColor=FFB000&labelColor=090014)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-FFB000?style=flat-square&logo=cloudflare&logoColor=FFB000&labelColor=090014)
-![Docker](https://img.shields.io/badge/Docker-FFB000?style=flat-square&logo=docker&logoColor=FFB000&labelColor=090014)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-FFB000?style=flat-square&logo=kubernetes&logoColor=FFB000&labelColor=090014)
-![Terraform](https://img.shields.io/badge/Terraform-FFB000?style=flat-square&logo=terraform&logoColor=FFB000&labelColor=090014)
-![Ansible](https://img.shields.io/badge/Ansible-FFB000?style=flat-square&logo=ansible&logoColor=FFB000&labelColor=090014)
-![Nginx](https://img.shields.io/badge/Nginx-FFB000?style=flat-square&logo=nginx&logoColor=FFB000&labelColor=090014)
-![Jenkins](https://img.shields.io/badge/Jenkins-FFB000?style=flat-square&logo=jenkins&logoColor=FFB000&labelColor=090014)
-![Prometheus](https://img.shields.io/badge/Prometheus-FFB000?style=flat-square&logo=prometheus&logoColor=FFB000&labelColor=090014)
-![Grafana](https://img.shields.io/badge/Grafana-FFB000?style=flat-square&logo=grafana&logoColor=FFB000&labelColor=090014)
-![Datadog](https://img.shields.io/badge/Datadog-FFB000?style=flat-square&logo=datadog&logoColor=FFB000&labelColor=090014)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-FFB000?style=flat-square&logo=githubactions&logoColor=FFB000&labelColor=090014)
-![Kafka](https://img.shields.io/badge/Kafka-FFB000?style=flat-square&logo=apachekafka&logoColor=FFB000&labelColor=090014)
-
-<p>
-  <img src="https://img.shields.io/badge/05_DATA_&_AI-FF4D6D?style=flat-square&labelColor=090014" />
-</p>
-
-![Spark](https://img.shields.io/badge/Apache_Spark-FF4D6D?style=flat-square&logo=apachespark&logoColor=FF4D6D&labelColor=090014)
-![Hadoop](https://img.shields.io/badge/Hadoop-FF4D6D?style=flat-square&logo=apachehadoop&logoColor=FF4D6D&labelColor=090014)
-![Hive](https://img.shields.io/badge/Hive-FF4D6D?style=flat-square&logo=apachehive&logoColor=FF4D6D&labelColor=090014)
-![Airflow](https://img.shields.io/badge/Airflow-FF4D6D?style=flat-square&logo=apacheairflow&logoColor=FF4D6D&labelColor=090014)
-![Flink](https://img.shields.io/badge/Flink-FF4D6D?style=flat-square&logo=apacheflink&logoColor=FF4D6D&labelColor=090014)
-![Pandas](https://img.shields.io/badge/Pandas-FF4D6D?style=flat-square&logo=pandas&logoColor=FF4D6D&labelColor=090014)
-![NumPy](https://img.shields.io/badge/NumPy-FF4D6D?style=flat-square&logo=numpy&logoColor=FF4D6D&labelColor=090014)
-![PyTorch](https://img.shields.io/badge/PyTorch-FF4D6D?style=flat-square&logo=pytorch&logoColor=FF4D6D&labelColor=090014)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF4D6D?style=flat-square&logo=tensorflow&logoColor=FF4D6D&labelColor=090014)
-![Keras](https://img.shields.io/badge/Keras-FF4D6D?style=flat-square&logo=keras&logoColor=FF4D6D&labelColor=090014)
-![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-FF4D6D?style=flat-square&logo=scikitlearn&logoColor=FF4D6D&labelColor=090014)
-![MLflow](https://img.shields.io/badge/MLflow-FF4D6D?style=flat-square&logo=mlflow&logoColor=FF4D6D&labelColor=090014)
-![CUDA](https://img.shields.io/badge/CUDA-FF4D6D?style=flat-square&logo=nvidia&logoColor=FF4D6D&labelColor=090014)
-![OpenCV](https://img.shields.io/badge/OpenCV-FF4D6D?style=flat-square&logo=opencv&logoColor=FF4D6D&labelColor=090014)
-
-<p>
-  <img src="https://img.shields.io/badge/06_TOOLS_&_ENGINEERING-00F5FF?style=flat-square&labelColor=090014" />
-</p>
-
-![Git](https://img.shields.io/badge/Git-00F5FF?style=flat-square&logo=git&logoColor=00F5FF&labelColor=090014)
-![GitHub](https://img.shields.io/badge/GitHub-00F5FF?style=flat-square&logo=github&logoColor=00F5FF&labelColor=090014)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-00F5FF?style=flat-square&logo=bitbucket&logoColor=00F5FF&labelColor=090014)
-![CMake](https://img.shields.io/badge/CMake-00F5FF?style=flat-square&logo=cmake&logoColor=00F5FF&labelColor=090014)
-![Maven](https://img.shields.io/badge/Maven-00F5FF?style=flat-square&logo=apachemaven&logoColor=00F5FF&labelColor=090014)
-![Postman](https://img.shields.io/badge/Postman-00F5FF?style=flat-square&logo=postman&logoColor=00F5FF&labelColor=090014)
-![Selenium](https://img.shields.io/badge/Selenium-00F5FF?style=flat-square&logo=selenium&logoColor=00F5FF&labelColor=090014)
-![Playwright](https://img.shields.io/badge/Playwright-00F5FF?style=flat-square&logo=playwright&logoColor=00F5FF&labelColor=090014)
-![Vitest](https://img.shields.io/badge/Vitest-00F5FF?style=flat-square&logo=vitest&logoColor=00F5FF&labelColor=090014)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-00F5FF?style=flat-square&logo=ffmpeg&logoColor=00F5FF&labelColor=090014)
-![Arduino](https://img.shields.io/badge/Arduino-00F5FF?style=flat-square&logo=arduino&logoColor=00F5FF&labelColor=090014)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-00F5FF?style=flat-square&logo=raspberrypi&logoColor=00F5FF&labelColor=090014)
-![Godot](https://img.shields.io/badge/Godot-00F5FF?style=flat-square&logo=godotengine&logoColor=00F5FF&labelColor=090014)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-00F5FF?style=flat-square&logo=unrealengine&logoColor=00F5FF&labelColor=090014)
-![OpenGL](https://img.shields.io/badge/OpenGL-00F5FF?style=flat-square&logo=opengl&logoColor=00F5FF&labelColor=090014)
-![Power BI](https://img.shields.io/badge/Power_BI-00F5FF?style=flat-square&logo=powerbi&logoColor=00F5FF&labelColor=090014)
-![Figma](https://img.shields.io/badge/Figma-00F5FF?style=flat-square&logo=figma&logoColor=00F5FF&labelColor=090014)
-![Canva](https://img.shields.io/badge/Canva-00F5FF?style=flat-square&logo=canva&logoColor=00F5FF&labelColor=090014)
-![Jira](https://img.shields.io/badge/Jira-00F5FF?style=flat-square&logo=jira&logoColor=00F5FF&labelColor=090014)
-![Notion](https://img.shields.io/badge/Notion-00F5FF?style=flat-square&logo=notion&logoColor=00F5FF&labelColor=090014)
-![Tor](https://img.shields.io/badge/Tor-00F5FF?style=flat-square&logo=torproject&logoColor=00F5FF&labelColor=090014)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-00F5FF?style=flat-square&logo=elasticsearch&logoColor=00F5FF&labelColor=090014)
+> Add your strongest public repositories here as you publish them. A few well-documented, working projects are more valuable than a long list of unfinished ideas.
 
 ---
 
-## `03 // GITHUB_METRICS`
+## `06. COLLABORATION & OWNERSHIP`
+
+Good engineering is a team activity.
+
+I value:
+
+- Clear technical communication.
+- Constructive code reviews.
+- Writing useful issues and pull requests.
+- Taking responsibility for assigned work.
+- Sharing context and documenting decisions.
+- Respecting maintainers' time and project conventions.
+- Balancing delivery speed with long-term maintainability.
+
+---
+
+## `07. GITHUB ACTIVITY`
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=090014&title_color=FF00A8&icon_color=00F5FF&text_color=E0D7FF&ring_color=FF00A8" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=omkar1122&hide_border=true&background=090014&ring=FF00A8&fire=FF4D6D&currStreakLabel=00F5FF&sideLabels=9D4EDD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B7AA8" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=F3EBD7&title_color=356859&icon_color=AD7138&text_color=443D32" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=omkar1122&hide_border=true&background=F3EBD7&ring=AD7138&fire=AD7138&currStreakLabel=356859&sideLabels=356859&currStreakNum=443D32&sideNums=443D32&dates=827968" />
 </p>
 
 <p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=090014&title_color=FF00A8&text_color=00F5FF" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=F3EBD7&title_color=356859&text_color=443D32" />
 </p>
 
 ---
 
-## `04 // NETWORK_CONNECTIONS`
+## `08. CONNECT`
 
 <p align="center">
+  <a href="https://github.com/omkar1122">
+    <img src="https://img.shields.io/badge/GITHUB-356859?style=for-the-badge&logo=github&logoColor=white&labelColor=F3EBD7" />
+  </a>
   <a href="https://www.linkedin.com/in/omkar-jadiya-b92113336/">
-    <img src="https://img.shields.io/badge/LINKEDIN-FF00A8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090014" />
+    <img src="https://img.shields.io/badge/LINKEDIN-AD7138?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=F3EBD7" />
   </a>
   <a href="https://discord.gg/3NPzakMrk">
-    <img src="https://img.shields.io/badge/DISCORD-00F5FF?style=for-the-badge&logo=discord&logoColor=white&labelColor=090014" />
-  </a>
-  <a href="https://github.com/omkar1122">
-    <img src="https://img.shields.io/badge/GITHUB-9D4EDD?style=for-the-badge&logo=github&logoColor=white&labelColor=090014" />
+    <img src="https://img.shields.io/badge/DISCORD-356859?style=for-the-badge&logo=discord&logoColor=white&labelColor=F3EBD7" />
   </a>
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=omkar1122&style=for-the-badge&color=FF00A8&label=PROFILE+SIGNALS" />
-</p>
 
 <p align="center">
   <samp>
-    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━<br/>
-    <b>END OF TRANSMISSION</b><br/>
-    <code>root@omkar:~$ exit 0</code><br/>
-    <i>Always curious. Always learning. Always building.</i><br/>
-    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    ============================================<br/>
+    OMKAR WORKSTATION // SESSION COMPLETE<br/>
+    C:\OMKAR> exit<br/>
+    <b>Always curious. Always learning. Always building.</b><br/>
+    ============================================
   </samp>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=omkar1122&style=flat-square&color=356859&label=VISITORS" />
 </p>

@@ -120,13 +120,14 @@ motto: "Build. Understand. Improve."
 <!-- GITHUB CONTROL PANEL -->
 
 
-# OMKAR JADIYA — GitHub Profile README
+```html
+<table width="100%">
+<tr>
+<td colspan="2" align="center">
 
 <!-- HEADER -->
 
-<div align="center">
-
-```
+<pre>
 ╔══════════════════════════════════════════════════════════════════╗
 ║  ██████╗ ███╗   ███╗██╗  ██╗ █████╗ ██████╗                     ║
 ║ ██╔═══██╗████╗ ████║██║ ██╔╝██╔══██╗██╔══██╗                    ║
@@ -137,7 +138,7 @@ motto: "Build. Understand. Improve."
 ╠══════════════════════════════════════════════════════════════════╣
 ║  SOFTWARE ENGINEER · BITS PILANI · BUILD. UNDERSTAND. IMPROVE.   ║
 ╚══════════════════════════════════════════════════════════════════╝
-```
+</pre>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=15&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=480&lines=%3E+INITIALIZING+DEVELOPER+PROFILE...;%3E+LOADING+SYSTEMS+%2F+AI+%2F+OPEN+SOURCE...;%3E+STATUS%3A+ALWAYS+BUILDING...;%3E+READY+FOR+COLLABORATION+%E2%96%88)](https://git.io/typing-svg)
 
@@ -146,13 +147,11 @@ motto: "Build. Understand. Improve."
 <img src="https://img.shields.io/badge/MODE-OPEN_SOURCE-00FFFF?style=flat-square&logo=github&logoColor=black&labelColor=0a0a0a" />
 <img src="https://komarev.com/ghpvc/?username=omkar1122&style=flat-square&color=39FF14&label=VISITORS&labelColor=0a0a0a" />
 
-</div>
+</td>
+</tr>
 
----
+<!-- PROFILE ROW -->
 
-<!-- PROFILE TABLE: PRESERVED -->
-
-<table>
 <tr>
 <td width="32%" valign="top" align="center">
 
@@ -194,6 +193,7 @@ motto: "Build. Understand. Improve."
 </pre>
 
 </td>
+
 <td width="68%" valign="top">
 
 <pre>
@@ -225,13 +225,11 @@ motto: "Build. Understand. Improve."
 
 </td>
 </tr>
-</table>
 
----
+<!-- GITHUB DASHBOARD ROW -->
 
-<!-- GITHUB CONTROL PANEL -->
-
-<div align="center">
+<tr>
+<td colspan="2" align="center">
 
 <pre>
 ╔══════════════════════════════════════════════════╗
@@ -239,25 +237,26 @@ motto: "Build. Understand. Improve."
 ╚══════════════════════════════════════════════════╝
 </pre>
 
-<p align="center">
 <a href="https://github.com/omkar1122">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide_title=true&hide=issues" />
+<img width="47%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide_title=true&hide=issues" />
 </a>
 <a href="https://github.com/omkar1122">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&hide_title=true" />
+<img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&hide_title=true" />
 </a>
-</p>
 
-<p align="center">
-<img width="80%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
-</p>
+<br/>
 
-</div>
+<img width="75%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
 
----
+</td>
+</tr>
 
-<div align="center">
+<tr>
+<td colspan="2" align="center">
 
 **BUILD. UNDERSTAND. IMPROVE.**
 
-</div>
+</td>
+</tr>
+</table>
+```

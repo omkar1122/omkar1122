@@ -256,7 +256,51 @@ stats:
 
 motto: "Build. Understand. Improve."
 ```
+<table>
+<tr>
+<td width="40%" valign="top">
 
+<!-- YOUR EXISTING LEFT PROFILE / ASCII PORTRAIT -->
+
+</td>
+<td width="60%" valign="top">
+
+<!-- YOUR EXISTING PLAYER_PROFILE YAML -->
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<div align="center">
+
+<pre>
+╔══════════════════════════════════════════════════════════════╗
+║                  ░ GITHUB CONTROL PANEL ░                    ║
+╚══════════════════════════════════════════════════════════════╝
+</pre>
+
+<a href="https://github.com/omkar1122">
+<img width="32%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&card_width=250&custom_title=SYSTEM+METRICS" />
+</a>
+<a href="https://github.com/omkar1122">
+<img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&card_width=250&custom_title=LANGUAGES" />
+</a>
+<img width="32%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+
+<pre>
+╔══════════════════════════════════════════════════════════════╗
+║                   ░ ACTIVITY MATRIX ░                        ║
+╚══════════════════════════════════════════════════════════════╝
+</pre>
+
+<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=0d1117&color=39FF14&line=FFB000&point=ffffff&area=true&area_color=39FF14&hide_border=true&custom_title=COMMIT+TIMELINE&height=120" />
+
+</div>
+
+</td>
+</tr>
+</table>
 </td>
 </tr>
 </table>
@@ -272,39 +316,6 @@ motto: "Build. Understand. Improve."
 </pre>
 
 <img src="https://skillicons.dev/icons?i=c,cpp,python,java,go,rust,js,ts,bash,solidity,react,nextjs,nodejs,spring,django,fastapi,graphql,postgres,mysql,mongodb,redis,sqlite,firebase,supabase,aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,nginx,jenkins,pytorch,tensorflow,opencv,sklearn,numpy,pandas,git,github,linux,cmake,postman,figma,vscode,vim&theme=dark&perline=12" />
-
-</div>
-
----
-<div align="center">
-
-<pre>
-╔══════════════════════════════════════════════════════════════╗
-║                  ░ GITHUB CONTROL PANEL ░                    ║
-╚══════════════════════════════════════════════════════════════╝
-</pre>
-
-<a href="https://github.com/omkar1122">
-<img width="32%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&card_width=280&custom_title=SYSTEM+METRICS" />
-</a>
-<a href="https://github.com/omkar1122">
-<img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&card_width=280&custom_title=LANGUAGES" />
-</a>
-<img width="32%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
-
-</div>
-
----
-
-<div align="center">
-
-<pre>
-╔══════════════════════════════════════════════════════════════╗
-║                   ░ ACTIVITY MATRIX ░                        ║
-╚══════════════════════════════════════════════════════════════╝
-</pre>
-
-<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=0d1117&color=39FF14&line=FFB000&point=ffffff&area=true&area_color=39FF14&hide_border=true&custom_title=COMMIT+TIMELINE&height=150" />
 
 </div>
 

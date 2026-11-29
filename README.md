@@ -209,7 +209,7 @@ interests:
   - Distributed Systems
   - Cybersecurity
   - Cloud Infrastructure
-  - Software Engineering
+  - AI Software Engineering
 
 currently_exploring:
   - Systems Programming

@@ -98,22 +98,26 @@ quests:
 
 motto: "Build. Understand. Improve."
 ```
-<pre>
-╔══════════════════════════════════╗
-║         GITHUB CONTROL PANEL     ║
-╚══════════════════════════════════╝
-</pre>
 
-<p align="center">
-<img width="55%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide_title=true&hide=issues" />
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&hide_title=true" />
-</p>
-
-<p align="center">
-<img width="95%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
-</p>
 
 </td>
 </tr>
 </table>
+<div align="center">
 
+<pre>
+╔══════════════════════════════════════════════════╗
+║              GITHUB CONTROL PANEL               ║
+╚══════════════════════════════════════════════════╝
+</pre>
+
+<p align="center">
+<img width="45%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide_title=true&hide=issues" />
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&hide_title=true" />
+</p>
+
+<p align="center">
+<img width="75%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+</p>
+
+<!-- GITHUB CONTROL PANEL -->

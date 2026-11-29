@@ -13,7 +13,6 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
 
 
 # 💫 About Me:
@@ -24,6 +23,9 @@ I enjoy understanding things from the ground up, exploring how complex systems w
 I like learning by building, experimenting with new technologies, breaking things, and figuring out how they work. I'm also interested in ideas beyond computer science, especially economics, decision-making, and the way technology shapes the world around us.
 
 Always curious, always learning, and looking to build things that are genuinely useful.
+-->
+
+
 
 # omkar@github:~$
 

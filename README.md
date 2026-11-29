@@ -256,55 +256,96 @@ stats:
 
 motto: "Build. Understand. Improve."
 ```
-<table>
-<tr>
-<td width="40%" valign="top">
-
-<!-- YOUR EXISTING LEFT PROFILE / ASCII PORTRAIT -->
-
-</td>
-<td width="60%" valign="top">
-
-<!-- YOUR EXISTING PLAYER_PROFILE YAML -->
-
 </td>
 </tr>
+</table>
+ <table>
 <tr>
-<td colspan="2">
-
-<div align="center">
+<td width="38%" valign="top">
 
 <pre>
-╔══════════════════════════════════════════════════════════════╗
-║                  ░ GITHUB CONTROL PANEL ░                    ║
-╚══════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════╗
+║          OMKAR / PROFILE             ║
+╠══════════════════════════════════════╣
+║                                      ║
+║       101010101010101010101010        ║
+║       10101010%%%=.:-:.  *@101010     ║
+║       1010#@###+.  .     .@101010     ║
+║       @@@=##=.           -@101010     ║
+║       @@@+-:.           =%@101010     ║
+║       @@@*              -@@101010     ║
+║       @@@+        -=+**= %@#101010     ║
+║       10@-     :*%##**#- %@#101010     ║
+║       10%=      :*%#%#*=+:%@*101010    ║
+║       10%=   .::--+#%%#+::*%+101010    ║
+║       10101%: -=+-:..--: .-=+=*101010  ║
+║       10101@%+ ==-...: -: +**101010     ║
+║       10101@#=+-. -=++++*=.**=+*@101010 ║
+║       101010%+=-- =+*++*##*-:*#%#*@1010 ║
+║       10101%%#*--. =+*+++**=+--+=-@1010  ║
+║       10101010%*=- :=*###+:...-: +*@1010 ║
+║       10101010101%#  .-+*. .--==- %@1010  ║
+║       10101010101%%#   :.=+=:  -. =@@1010 ║
+║       101010101010@@#       :  -@@@1010   ║
+║       1010101010101%@+.     .=@@@1010     ║
+║                                      ║
+╠══════════════════════════════════════╣
+║  > OMKAR JADIYA                      ║
+║  > SOFTWARE ENGINEER                 ║
+║  > BITS PILANI                       ║
+║  > github.com/omkar1122              ║
+╚══════════════════════════════════════╝
 </pre>
 
-<a href="https://github.com/omkar1122">
-<img width="32%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&card_width=250&custom_title=SYSTEM+METRICS" />
-</a>
-<a href="https://github.com/omkar1122">
-<img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&card_width=250&custom_title=LANGUAGES" />
-</a>
-<img width="32%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+</td>
+<td width="62%" valign="top">
 
 <pre>
-╔══════════════════════════════════════════════════════════════╗
-║                   ░ ACTIVITY MATRIX ░                        ║
-╚══════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════╗
+║          PLAYER_PROFILE.yml         ║
+╚══════════════════════════════════════╝
 </pre>
 
-<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=0d1117&color=39FF14&line=FFB000&point=ffffff&area=true&area_color=39FF14&hide_border=true&custom_title=COMMIT+TIMELINE&height=120" />
+```yaml
+entity:
+  handle: "@omkar1122"
+  class: "Software Engineer"
+  campus: "BITS Pilani"
+  timezone: "IST"
 
-</div>
+specialization:
+  core: ["Software", "Backend"]
+  systems: ["Systems Programming", "Distributed Systems"]
+  intelligence: ["AI/ML", "Deep Learning", "GenAI"]
+  infrastructure: ["Cloud", "DevOps", "Platform Engineering"]
+  emerging: ["Blockchain", "FinTech", "Developer Tools"]
+
+active_quests:
+  - "Systems Engineering"
+  - "AI & Intelligent Systems"
+  - "Open Source"
+
+motto: "Build. Understand. Improve."
+```
+
+<pre>
+╔══════════════════════════════════════╗
+║        ░ GITHUB CONTROL PANEL ░      ║
+╚══════════════════════════════════════╝
+</pre>
+
+<p align="center">
+<a href="https://github.com/omkar1122"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide_title=true&hide=issues" /></a>
+<a href="https://github.com/omkar1122"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&hide_title=true" /></a>
+</p>
+
+<p align="center">
+<img width="90%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+</p>
 
 </td>
 </tr>
 </table>
-</td>
-</tr>
-</table>
-
 ---
 
  <div align="center">

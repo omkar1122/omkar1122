@@ -120,7 +120,7 @@ motto: "Build. Understand. Improve."
 <!-- GITHUB CONTROL PANEL -->
 
 
-```html
+
 <table width="100%">
 <tr>
 <td colspan="2" align="center">
@@ -259,4 +259,3 @@ motto: "Build. Understand. Improve."
 </td>
 </tr>
 </table>
-```

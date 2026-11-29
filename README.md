@@ -1,6 +1,6 @@
 <!-- GITHUB CONTROL PANEL -->
 
-
+<source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
 
 <table width="100%">
 <tr>

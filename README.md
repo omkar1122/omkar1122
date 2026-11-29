@@ -123,5 +123,95 @@ motto: "Build. Understand. Improve."
 </table>
 ---
 
+<table>
+<tr>
+<td width="32%" valign="top" align="center">
 
+<pre>
+╔───────────────────────────────────────────────────────────────╗
+│  █▀▀█ █▀▀▀ █▀▀▀ █                                             │
+│  █──█ █──█ █──█ ▀                                             │
+│  ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ █                                             │
+╠───────────────────────────────────────────────────────────────╣
+│                                                               │
+│        101010101010101010101010101010101010101010101010       |
+│        10101010%%%=.:-:.               *@10101010101010       |
+│        1010#@###+.  .                  .@10101010101010       |
+│        @@@=##=.                        -@10101010101010       |
+│        @@@+-:.                        =%@10101010101010       |
+│        @@@*                           -@@10101010101010       |
+│        @@@+                    -=+**=  %@#1010101010101       |
+│        10@-                :.:*%##**#- %@#1010101010101       |
+│        10%=                 .:*%#%#*=+:%@*1010101010101       |
+│        10%=         .::..:--+#%%#+. .::*%+1010101010101       |
+│        10101%:     -=+-:..   .--:  . .-=+=*101010101010       |
+│        10101@%+    ==-...:   -:: :+   =**10101010101010       |
+│        10101@#=+-. -=-.=++++*=.**=+###*=*@1010101010101       |
+│        101010%+=-- =+*++*##*-:*#%#*****++@1010101010101       |
+│        10101%%#*--. =+*+++**=+--+=-+#%%=-@1010101010101       |
+│        10101010%*=-  :=*###+:...-:.  +* -@1010101010101       |
+│        10101010101%#   .-+*. .--==-==:. %@1010101010101       |
+│        10101010101%%#     :.=+=:   -.  =@@1010101010101       |
+│        101010101010@@#        :       -@@@1010101010101       |
+│        1010101010101%@+.             .=@@@1010101010101       |
+│        1010101010101@@%+==:.        ++%@@@@@10101010101       |
+│        10101010101010@@+++==---=+*#*+@@@@@@@@@@@@@10101       |
+│        1010101010101%@+++++++++**#=+@@@@@@@@@@@@@@@@@@@       |
+│        1010101010110@#:=*********=*@@@@@@@%@@@@@@@@@@@@       |
+│        101010101010@@@.-#**#***+=%@@@@@@%%%@@@@@@@@@@@@       |
+│                                                               │
+╠───────────────────────────────────────────────────────────────╣
+│  > OMKAR JADIYA                                               │
+│  > SWE IN PROGRESS                                            │
+│  > BITS PILANI                                                │
+╚───────────────────────────────────────────────────────────────╝
+</pre>
+
+</td>
+<td width="68%" valign="top">
+
+<pre>
+╔══════════════════════════════════╗
+║          PLAYER_PROFILE.yml      ║
+╚══════════════════════════════════╝
+</pre>
+
+```yaml
+handle: "@omkar1122"
+role: "Software Engineer"
+campus: "BITS Pilani"
+timezone: "IST"
+
+focus:
+  - Backend & Systems
+  - AI / ML & GenAI
+  - Distributed Systems
+  - Cloud & DevOps
+  - Blockchain & FinTech
+
+quests:
+  - Systems Engineering
+  - Intelligent Systems
+  - Open Source
+
+motto: "Build. Understand. Improve."
+```
+<pre>
+╔══════════════════════════════════╗
+║         GITHUB CONTROL PANEL     ║
+╚══════════════════════════════════╝
+</pre>
+
+<p align="center">
+<img width="47%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide_title=true&hide=issues" />
+<img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&hide_title=true" />
+</p>
+
+<p align="center">
+<img width="95%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+</p>
+
+</td>
+</tr>
+</table>
 

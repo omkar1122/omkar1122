@@ -277,40 +277,32 @@ motto: "Build. Understand. Improve."
 
 ---
 
-<div align="center">
+### ░ GITHUB.EXE — SYSTEM STATUS
 
-<pre>
-╔══════════════════════════════════════════════════════════════╗
-║                  ░ GITHUB CONTROL PANEL ░                    ║
-╚══════════════════════════════════════════════════════════════╝
-</pre>
+<p align="center">
+  <a href="https://github.com/omkar1122">
+    <img height="105" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide=issues&custom_title=PLAYER+STATS" />
+  </a>
+  <a href="https://github.com/omkar1122">
+    <img height="105" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&custom_title=CODE+MIX" />
+  </a>
+</p>
 
-<a href="https://github.com/omkar1122">
-<img width="42%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&card_width=320&custom_title=SYSTEM+METRICS" />
-</a>
-<a href="https://github.com/omkar1122">
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&card_width=320&custom_title=LANGUAGES" />
-</a>
+<p align="center">
+  <img height="90" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+</p>
 
-<br/>
+### ░ COMMIT.PIXEL — ACTIVITY
 
-<img width="65%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+<p align="center">
+  <a href="https://github.com/omkar1122">
+    <img width="85%" src="https://ghchart.rshah.org/39FF14/omkar1122" alt="Omkar's GitHub contribution graph" />
+  </a>
+</p>
 
-</div>
-
----
-
-<div align="center">
-
-<pre>
-╔══════════════════════════════════════════════════════════════╗
-║                   ░ ACTIVITY MATRIX ░                        ║
-╚══════════════════════════════════════════════════════════════╝
-</pre>
-
-<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=0d1117&color=39FF14&line=FFB000&point=ffffff&area=true&area_color=39FF14&hide_border=true&custom_title=COMMIT+TIMELINE&height=150" />
-
-</div>
+<p align="center">
+  <sub>█ SYSTEM ONLINE · CONTRIBUTIONS LOADING · END OF TRANSMISSION █</sub>
+</p>
 
 ---
 

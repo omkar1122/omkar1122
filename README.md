@@ -146,23 +146,17 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 -->
 
-# `C:\OMKAR\PROFILE>`
+# `C:\OMKAR> SYSTEM PROFILE`
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=22&duration=3000&pause=1000&color=356859&center=true&vCenter=true&width=650&lines=OMKAR+JADIYA;SOFTWARE+ENGINEERING;OPEN+SOURCE+%2F+SYSTEMS+%2F+AI" alt="Typing animation" />
+  <img src="https://img.shields.io/badge/WORKSTATION-ONLINE-39FF14?style=flat-square&labelColor=071A0F" />
+  <img src="https://img.shields.io/badge/OPERATOR-OMKAR-FFB000?style=flat-square&labelColor=071A0F" />
+  <img src="https://img.shields.io/badge/BITS-PILANI-39FF14?style=flat-square&labelColor=071A0F" />
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/WORKSTATION-ONLINE-356859?style=for-the-badge&labelColor=F3EBD7" />
-  <img src="https://img.shields.io/badge/USER-OMKAR-AD7138?style=for-the-badge&labelColor=F3EBD7" />
-  <img src="https://img.shields.io/badge/EDUCATION-BITS_PILANI-356859?style=for-the-badge&labelColor=F3EBD7" />
-</p>
-
----
 
 <table>
 <tr>
-<td width="40%" valign="middle">
+<td width="38%" valign="middle">
 
 <pre>
 101010101010101010101010101010101010101010101010
@@ -193,325 +187,56 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 </pre>
 
 </td>
-<td width="60%" valign="middle">
+<td width="62%" valign="middle">
 
-### `SYSTEM INFORMATION`
+### `OMKAR JADIYA`
 
 ```yaml
-name: Omkar Jadiya
 role: Computer Science Student
-institution: BITS Pilani
+education: BITS Pilani
 
 focus:
   - Software Engineering
   - Backend & Distributed Systems
-  - Artificial Intelligence
-  - Systems Programming
-  - Cloud & Infrastructure
-
-interests:
+  - AI & Systems Programming
+  - Cloud Infrastructure
   - Open Source
-  - Developer Tools
-  - System Architecture
-  - Emerging Technologies
 
-mindset:
-  - Understand the fundamentals
-  - Build practical solutions
-  - Learn from real systems
-  - Share knowledge
+mindset: Build. Understand. Improve.
+status: Always learning...
 ```
+
+**ABOUT**
+
+Exploring how technology works, from low-level computing to large-scale systems. Interested in building software, understanding complex architectures and contributing to useful projects.
+
+**CURRENT INTERESTS**
+
+`Engineering` `Open Source` `AI` `Systems` `Infrastructure`
 
 </td>
 </tr>
 </table>
 
-## `01. ABOUT`
-
-```console
-C:\OMKAR> type about.txt
-```
-
-I'm a Computer Science student interested in understanding how software works — from low-level computing and programming languages to distributed systems and AI.
-
-I enjoy exploring unfamiliar technologies, understanding existing codebases, building practical projects and learning how engineering decisions affect real-world systems.
-
-I believe good engineering is not just about writing code. It's about solving problems, making systems understandable, collaborating with others and building things that can be maintained.
-
-**Always curious. Always learning. Always building.**
-
 ---
 
-## `02. ENGINEERING TOOLBOX`
-
-<details open>
-<summary><b>[01] PROGRAMMING LANGUAGES</b></summary>
-<br/>
-
-![C](https://img.shields.io/badge/C-356859?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-356859?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-356859?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-356859?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-356859?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-356859?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-356859?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-356859?style=flat-square&logo=rust&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-356859?style=flat-square&logo=solidity&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-356859?style=flat-square&logo=gnubash&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>[02] BACKEND & APPLICATION ENGINEERING</b></summary>
-<br/>
-
-![Node.js](https://img.shields.io/badge/Node.js-AD7138?style=flat-square&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-AD7138?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-AD7138?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-AD7138?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-AD7138?style=flat-square&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-AD7138?style=flat-square&logo=react&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-AD7138?style=flat-square&logo=electron&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-AD7138?style=flat-square&logo=tauri&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-AD7138?style=flat-square&logo=vite&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-AD7138?style=flat-square&logo=graphql&logoColor=white)
-![tRPC](https://img.shields.io/badge/tRPC-AD7138?style=flat-square&logo=trpc&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>[03] DATABASES & DATA SYSTEMS</b></summary>
-<br/>
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-356859?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-356859?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-356859?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-356859?style=flat-square&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-356859?style=flat-square&logo=sqlite&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-356859?style=flat-square&logo=amazondynamodb&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-356859?style=flat-square&logo=neo4j&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-356859?style=flat-square&logo=prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-356859?style=flat-square&logo=supabase&logoColor=white)
-![Cassandra](https://img.shields.io/badge/Cassandra-356859?style=flat-square&logo=apachecassandra&logoColor=white)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-356859?style=flat-square&logo=influxdb&logoColor=white)
-![CockroachDB](https://img.shields.io/badge/CockroachDB-356859?style=flat-square&logo=cockroachlabs&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>[04] CLOUD, DEVOPS & INFRASTRUCTURE</b></summary>
-<br/>
-
-![AWS](https://img.shields.io/badge/AWS-AD7138?style=flat-square&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-AD7138?style=flat-square&logo=googlecloud&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-AD7138?style=flat-square&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-AD7138?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-AD7138?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-AD7138?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-AD7138?style=flat-square&logo=ansible&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-AD7138?style=flat-square&logo=nginx&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-AD7138?style=flat-square&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-AD7138?style=flat-square&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-AD7138?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-AD7138?style=flat-square&logo=grafana&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>[05] AI, ML & DATA ENGINEERING</b></summary>
-<br/>
-
-![PyTorch](https://img.shields.io/badge/PyTorch-356859?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-356859?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-356859?style=flat-square&logo=keras&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-356859?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-356859?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-356859?style=flat-square&logo=pandas&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-356859?style=flat-square&logo=apachespark&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-356859?style=flat-square&logo=apachekafka&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-356859?style=flat-square&logo=apacheairflow&logoColor=white)
-![Flink](https://img.shields.io/badge/Flink-356859?style=flat-square&logo=apacheflink&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-356859?style=flat-square&logo=nvidia&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-356859?style=flat-square&logo=opencv&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>[06] TESTING, TOOLING & DEVELOPER EXPERIENCE</b></summary>
-<br/>
-
-![Git](https://img.shields.io/badge/Git-AD7138?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-AD7138?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-AD7138?style=flat-square&logo=postman&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-AD7138?style=flat-square&logo=playwright&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-AD7138?style=flat-square&logo=vitest&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-AD7138?style=flat-square&logo=selenium&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-AD7138?style=flat-square&logo=cmake&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-AD7138?style=flat-square&logo=apachemaven&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-AD7138?style=flat-square&logo=figma&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-AD7138?style=flat-square&logo=jira&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-AD7138?style=flat-square&logo=notion&logoColor=white)
-
-</details>
-
----
-
-## `03. ENGINEERING PRACTICES`
-
-```text
-+--------------------------------------------------+
-|              ENGINEERING CHECKLIST               |
-+--------------------------------------------------+
-| [x] Understand the problem before coding         |
-| [x] Break complex problems into smaller units    |
-| [x] Think about architecture and trade-offs      |
-| [x] Keep code readable and maintainable          |
-| [x] Learn from debugging and failure              |
-| [x] Document decisions and important workflows   |
-| [x] Value collaboration and knowledge sharing     |
-+--------------------------------------------------+
-```
-
-Areas I focus on improving:
-
-- **Software design:** modularity, abstraction, SOLID principles, design patterns and clean architecture.
-- **Backend engineering:** APIs, databases, authentication, caching and distributed systems.
-- **Reliability:** testing, error handling, observability and performance.
-- **Infrastructure:** Linux, containers, CI/CD, cloud and deployment.
-- **Security:** secure coding, dependency management and threat awareness.
-
----
-
-## `04. OPEN SOURCE`
-
-I want to contribute to projects that solve real engineering problems and help developers build better software.
-
-My open-source contribution interests:
-
-- Understanding existing repositories and codebases.
-- Fixing bugs and improving existing functionality.
-- Writing tests and improving test coverage.
-- Improving documentation and developer onboarding.
-- Building examples, tooling and automation.
-- Reviewing code and participating in technical discussions.
-
-```console
-C:\OMKAR\OPEN_SOURCE> git status
-
-Interested in:
-  [ ] Good first issues
-  [ ] Bug fixes
-  [ ] Documentation
-  [ ] Tests & quality
-  [ ] Developer tooling
-  [ ] Feature contributions
-```
-
----
-
-## `05. PROJECTS & BUILDING`
-
-I enjoy building projects that help me understand real engineering concepts.
-
-Some areas I explore:
-
-| Area | Engineering focus |
-|---|---|
-| Backend systems | APIs, databases, authentication |
-| Distributed systems | Messaging, caching, scalability |
-| AI applications | LLMs, RAG, intelligent workflows |
-| Developer tools | Automation, CLI tools, productivity |
-| Systems programming | Memory, concurrency, performance |
-| Cloud infrastructure | Containers, deployment, monitoring |
-
-> Add your strongest public repositories here as you publish them. A few well-documented, working projects are more valuable than a long list of unfinished ideas.
-
----
-
-## `06. COLLABORATION & OWNERSHIP`
-
-Good engineering is a team activity.
-
-I value:
-
-- Clear technical communication.
-- Constructive code reviews.
-- Writing useful issues and pull requests.
-- Taking responsibility for assigned work.
-- Sharing context and documenting decisions.
-- Respecting maintainers' time and project conventions.
-- Balancing delivery speed with long-term maintainability.
-
----
-
-## `07 // MEMORY & SYSTEM DIAGNOSTICS`
-
-```text
-╔══════════════════════════════════════════════════════╗
-║  OMKAR WORKSTATION  /  GITHUB MONITOR  /  V1.0       ║
-╠══════════════════════════════════════════════════════╣
-║                                                      ║
-║  > INITIALIZING GITHUB CONNECTION...          [ OK ] ║
-║  > LOADING CONTRIBUTION DATA...                [ OK ] ║
-║  > READING REPOSITORY METRICS...               [ OK ] ║
-║  > SYSTEM STATUS: ONLINE                             ║
-║                                                      ║
-╚══════════════════════════════════════════════════════╝
-```
+### `> GITHUB SYSTEM MONITOR`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=false&border_color=39FF14&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&icon_color=FFB000&border_radius=0" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=omkar1122&hide_border=false&border_radius=0&background=071A0F&border=39FF14&stroke=1B5E20&ring=FFB000&fire=FFB000&currStreakNum=E8FFE8&sideNums=39FF14&currStreakLabel=39FF14&sideLabels=8FBF8F&dates=8FBF8F" width="49%" />
-</p>
-
-### `> LANGUAGE_MEMORY_MAP.exe`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=false&border_color=39FF14&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&border_radius=0" width="55%" />
-</p>
-
-### `> CONTRIBUTION_PIXEL_GRID.exe`
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=071A0F&color=39FF14&line=FFB000&point=E8FFE8&area=true&area_color=1B5E20&hide_border=false&custom_title=GITHUB%20CONTRIBUTION%20TIMELINE" width="100%" />
-</p>
-
-```text
-╔══════════════════════════════════════════════════════╗
-║  END OF DIAGNOSTICS                                  ║
-║  CONNECTION: ESTABLISHED                             ║
-║  OPERATOR: OMKAR                                     ║
-╚══════════════════════════════════════════════════════╝
-```
-
----
-
-## `08. CONNECT`
-
-<p align="center">
-  <a href="https://github.com/omkar1122">
-    <img src="https://img.shields.io/badge/GITHUB-356859?style=for-the-badge&logo=github&logoColor=white&labelColor=F3EBD7" />
-  </a>
-  <a href="https://www.linkedin.com/in/omkar-jadiya-b92113336/">
-    <img src="https://img.shields.io/badge/LINKEDIN-AD7138?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=F3EBD7" />
-  </a>
-  <a href="https://discord.gg/3NPzakMrk">
-    <img src="https://img.shields.io/badge/DISCORD-356859?style=for-the-badge&logo=discord&logoColor=white&labelColor=F3EBD7" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <samp>
-    ============================================<br/>
-    OMKAR WORKSTATION // SESSION COMPLETE<br/>
-    C:\OMKAR> exit<br/>
-    <b>Always curious. Always learning. Always building.</b><br/>
-    ============================================
-  </samp>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&border_color=39FF14&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&icon_color=FFB000&border_radius=0" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&border_color=39FF14&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&border_radius=0" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=omkar1122&style=flat-square&color=356859&label=VISITORS" />
+  <img src="https://img.shields.io/badge/LANGUAGES-C%20%7C%20C%2B%2B%20%7C%20PYTHON%20%7C%20JAVA%20%7C%20JS%20%7C%20TS%20%7C%20GO%20%7C%20RUST-356859?style=flat-square&labelColor=071A0F" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/omkar1122">GITHUB</a> ·
+  <a href="https://www.linkedin.com/in/omkar-jadiya-b92113336/">LINKEDIN</a> ·
+  <a href="https://discord.gg/3NPzakMrk">DISCORD</a>
+</p>
+
+<p align="center">
+  <code>Always curious. Always learning. Always building.</code>
 </p>

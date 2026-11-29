@@ -286,15 +286,15 @@ motto: "Build. Understand. Improve."
 </pre>
 
 <a href="https://github.com/omkar1122">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&ring_color=39FF14&border_radius=0&custom_title=SYSTEM+METRICS" />
+<img width="42%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&card_width=320&custom_title=SYSTEM+METRICS" />
 </a>
 <a href="https://github.com/omkar1122">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&border_radius=0&custom_title=LANGUAGE+DISTRIBUTION" />
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&card_width=320&custom_title=LANGUAGES" />
 </a>
 
 <br/>
 
-<img width="98%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+<img width="65%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
 
 </div>
 
@@ -308,9 +308,7 @@ motto: "Build. Understand. Improve."
 ╚══════════════════════════════════════════════════════════════╝
 </pre>
 
-<a href="https://github.com/omkar1122">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=0d1117&color=39FF14&line=FFB000&point=ffffff&area=true&area_color=39FF14&hide_border=true&custom_title=COMMIT+TIMELINE" />
-</a>
+<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=0d1117&color=39FF14&line=FFB000&point=ffffff&area=true&area_color=39FF14&hide_border=true&custom_title=COMMIT+TIMELINE&height=150" />
 
 </div>
 

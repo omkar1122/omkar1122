@@ -1,39 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="837" height="436" viewBox="0 0 837 436" role="img" aria-label="ASCII GitHub profile card for avi02iter">
   <rect x="0.5" y="0.5" width="836" height="435" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <!-- YOUR ASCII ART: replaces only the original left-side artwork -->
+  <text x="28" y="54.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">         @@=.:-:.             @</text>
+  <text x="28" y="68.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">       @@#+.:=.               %@</text>
+  <text x="28" y="83.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">     @@=.                      |@</text>
+  <text x="28" y="97.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">    @@:.                       =@@</text>
+  <text x="28" y="112.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">   @%+                         -@@@</text>
+  <text x="28" y="126.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">  @+                    -=+**=  %@@</text>
+  <text x="28" y="141.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">  @-                :.:*%##**#- %@@</text>
+  <text x="28" y="155.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">  @=                 .:*%#%#*=+:@@</text>
+  <text x="28" y="170.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">  @=         .::..:--+#%%#+--.::*%@</text>
+  <text x="28" y="184.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">   @@%:     -=+-:..   .--:  . .-=+@</text>
+  <text x="28" y="199.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">     @%+    ==-...:   -:: :+   =**@</text>
+  <text x="28" y="213.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">     @#=+-. -=-.=++++*=.**=+###*=*@</text>
+  <text x="28" y="228.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">     @@+=-- =+*++*##*-:*#%#*****++@</text>
+  <text x="28" y="242.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">      @#*--. =+*+++**=+--+=-+#%%=-@</text>
+  <text x="28" y="257.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">        @*=-  :=*###+:...-:.  +* -@</text>
+  <text x="28" y="271.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">          @@#   .-+*. .--==-==:. @</text>
+  <text x="28" y="286.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">           @@#     :.=+=:   -.  =@</text>
+  <text x="28" y="300.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">             @#        :       -@@</text>
+  <text x="28" y="315.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">             @@+.             .=@@@</text>
+  <text x="28" y="329.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">           @@@@%+==:.        ++%@@@@@</text>
+  <text x="28" y="344.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">      @@@@@@@@@@+++==---=+*#*+@@@@@@@@@@@@@</text>
+  <text x="28" y="358.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">    @@@@@@@@@@@+++++++++**#=+@@@@@@@@@@@@@@@@@@@</text>
+  <text x="28" y="373.0" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">@@@@@@@%@@@@@@#:=*********=*@@@@@@@%@@@@@@@@@@@@</text>
+  <text x="28" y="387.5" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="6.8">@@@@@@@%%%@@@@@.-#**#***+=%@@@@@@%%%@@@@@@@@@@@@</text>
 
-  <rect x="0.5" y="0.5" width="836" height="435" rx="8" fill="#0d1117" stroke="#30363d"/>
-  
-  <g fill="#c9d1d9"
-     font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace"
-     font-size="8"
-     xml:space="preserve">
-
-    <text x="28" y="42">         @@=.-:.             @</text>
-    <text x="28" y="51.8">       @@#+.:=.               %@</text>
-    <text x="28" y="61.4">     @@=.                      |@</text>
-    <text x="28" y="71">    @@:.                       =@@</text>
-    <text x="28" y="80.6">   @%+                         -@@@</text>
-    <text x="28" y="90.2">  @+                    -=+**=  %@@</text>
-    <text x="28" y="99.8">  @-                :.:*%##**#- %@@</text>
-    <text x="28" y="109.4">  @=                 .:*%#%#*=+:@@</text>
-    <text x="28" y="119">  @=         .::..:--+#%%#+--.::*%@</text>
-    <text x="28" y="128.6">   @@%:     -=+-:..   .--:  . .-=+@</text>
-    <text x="28" y="138.2">     @%+    ==-...:   -:: :+   =**@</text>
-    <text x="28" y="147.8">     @#=+-. -=-.=++++*=.**=+###*=*@</text>
-    <text x="28" y="157.4">     @@+=-- =+*++*##*-:*#%#*****++@</text>
-    <text x="28" y="167">      @#*--. =+*+++**=+--+=-+#%%=-@</text>
-    <text x="28" y="176.6">        @*=-  :=*###+:...-:.  +* -@</text>
-    <text x="28" y="186.2">          @@#   .-+*. .--==-==:. @</text>
-    <text x="28" y="195.8">           @@#     :.=+=:   -.  =@</text>
-    <text x="28" y="205.4">             @#        :       -@@</text>
-    <text x="28" y="215">             @@+.             .=@@@</text>
-    <text x="28" y="224.6">           @@@@%+==:.        ++%@@@@@</text>
-    <text x="28" y="234.2">      @@@@@@@@@@+++==---=+*#*+@@@@@@@@@@@@@</text>
-    <text x="28" y="243.8">    @@@@@@@@@@@+++++++++**#=+@@@@@@@@@@@@@@@@@@@</text>
-    <text x="28" y="253.4">@@@@@@@%@@@@@@#:=*********=*@@@@@@@%@@@@@@@@@@@@</text>
-    <text x="28" y="263">@@@@@@@%%%@@@@@.-#**#***+=%@@@@@@%%%@@@@@@@@@@@@</text>
-
-  </g>
   
   <!-- Profile Header -->
   <text x="252" y="43" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> omkar1122@github </tspan><tspan fill="#3d444d">──────────────────────────────────────</tspan></text>

@@ -1,9 +1,5 @@
 <!-- GITHUB CONTROL PANEL -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <!-- <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" /> -->
-  <img alt="Omkar_JD GitHub profile" src="dark_mode.svg" />
-</picture>
+
 
 <table width="100%">
 <tr>
@@ -26,6 +22,11 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=15&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=480&lines=%3E+INITIALIZING+DEVELOPER+PROFILE...;%3E+LOADING+SYSTEMS+%2F+AI+%2F+OPEN+SOURCE...;%3E+STATUS%3A+ALWAYS+BUILDING...;%3E+READY+FOR+COLLABORATION+%E2%96%88)](https://git.io/typing-svg)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <!-- <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" /> -->
+  <img alt="Omkar_JD GitHub profile" src="dark_mode.svg" />
+</picture>
 <img src="https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=flat-square&logo=gnometerminal&logoColor=black&labelColor=0a0a0a&color=39FF14" />
 <img src="https://img.shields.io/badge/NODE-BITS_PILANI-FFB000?style=flat-square&logo=academia&logoColor=black&labelColor=0a0a0a" />
 <img src="https://img.shields.io/badge/MODE-OPEN_SOURCE-00FFFF?style=flat-square&logo=github&logoColor=black&labelColor=0a0a0a" />

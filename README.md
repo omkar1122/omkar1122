@@ -220,35 +220,37 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 ╚───────────────────────────────────────────────────────────────╝
 ```
 
-</td>
+ </td>
 <td width="60%" valign="top">
 
-```yaml
-# ╔═══════════════════════════════╗
-# ║      PLAYER_PROFILE.yml       ║
-# ╚═══════════════════════════════╝
+<pre>
+╔═══════════════════════════════╗
+║      PLAYER_PROFILE.yml       ║
+╚═══════════════════════════════╝
+</pre>
 
+```yaml
 entity:
-  handle   : "@omkar1122"
-  name     : "Omkar Jadiya"
-  class    : "Software Engineer [In-Progress]"
-  campus   : "BITS Pilani"
-  timezone : "IST (UTC+5:30)"
+  handle: "@omkar1122"
+  name: "Omkar Jadiya"
+  class: "Software Engineer [In-Progress]"
+  campus: "BITS Pilani"
+  timezone: "IST (UTC+5:30)"
 
 specialization:
-  primary  : ["Backend", "Distributed Systems"]
+  primary: ["Backend", "Distributed Systems"]
   secondary: ["AI/ML", "Systems Programming"]
-  infra    : ["Cloud", "DevOps", "Open Source"]
+  infrastructure: ["Cloud", "DevOps", "Open Source"]
 
 active_quests:
-  - "[▓▓▓▓▓▓▓▓░░]  OSS Contributions"
-  - "[▓▓▓▓▓▓░░░░]  Scalable Systems"
-  - "[▓▓▓▓▓▓▓▓▓░]  Developer Tools"
+  - "[▓▓▓▓▓▓▓▓░░] OSS Contributions"
+  - "[▓▓▓▓▓▓░░░░] Scalable Systems"
+  - "[▓▓▓▓▓▓▓▓▓░] Developer Tools"
 
 stats:
-  curiosity : ████████████ MAX
-  endurance : ███████████░ HIGH
-  teamwork  : ████████████ MAX
+  curiosity: "MAX"
+  endurance: "HIGH"
+  teamwork: "MAX"
 
 motto: "Build. Understand. Improve."
 ```
@@ -261,66 +263,70 @@ motto: "Build. Understand. Improve."
 
 <div align="center">
 
-```
+<pre>
 ╔══════════════════════════════════════════════════════════════╗
 ║                  ░ TECHNOLOGY INVENTORY ░                    ║
 ╚══════════════════════════════════════════════════════════════╝
-```
+</pre>
 
 </div>
 
 **`[01]` ── LANGUAGES**
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,go,rust,js,ts,bash,solidity&theme=dark" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,go,rust,js,ts,bash,solidity&theme=dark" />
 </p>
 
 **`[02]` ── FRAMEWORKS & WEB**
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,django,graphql,redux,vite,electron,tauri&theme=dark" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,django,graphql,redux,vite,electron,tauri&theme=dark" />
 </p>
 
 **`[03]` ── DATABASES**
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,supabase,prisma&theme=dark" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,supabase,prisma&theme=dark" />
 </p>
 
 **`[04]` ── CLOUD & INFRASTRUCTURE**
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,nginx,jenkins,grafana&theme=dark" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,nginx,jenkins,grafana&theme=dark" />
 </p>
 
 **`[05]` ── AI & ML**
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
-<img src="https://img.shields.io/badge/NumPy-0d1117?style=flat-square&logo=numpy&logoColor=4dabcf" />
-<img src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=e70488" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=dark" />
 </p>
 
 **`[06]` ── TOOLS**
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,linux,cmake,postman,figma,vscode,vim&theme=dark" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,cmake,postman,figma,vscode,vim&theme=dark" />
 </p>
 
 ---
 
 <div align="center">
 
-```
+<pre>
 ╔══════════════════════════════════════════════════════════════╗
 ║                  ░ GITHUB CONTROL PANEL ░                    ║
 ╚══════════════════════════════════════════════════════════════╝
-```
+</pre>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&ring_color=39FF14&border_radius=0&custom_title=SYSTEM+METRICS" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&border_radius=0&custom_title=LANGUAGE+DISTRIBUTION" />
+<a href="https://github.com/omkar1122">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&ring_color=39FF14&border_radius=0&custom_title=SYSTEM+METRICS" />
+</a>
+<a href="https://github.com/omkar1122">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&border_radius=0&custom_title=LANGUAGE+DISTRIBUTION" />
+</a>
 
-<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+<br/>
+
+<img width="98%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
 
 </div>
 
@@ -328,13 +334,15 @@ motto: "Build. Understand. Improve."
 
 <div align="center">
 
-```
+<pre>
 ╔══════════════════════════════════════════════════════════════╗
 ║                   ░ ACTIVITY MATRIX ░                        ║
 ╚══════════════════════════════════════════════════════════════╝
-```
+</pre>
 
-[![Omkar's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=0d1117&color=39FF14&line=FFB000&point=ffffff&area=true&area_color=39FF14&hide_border=true&custom_title=COMMIT+TIMELINE)](https://github.com/omkar1122)
+<a href="https://github.com/omkar1122">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=0d1117&color=39FF14&line=FFB000&point=ffffff&area=true&area_color=39FF14&hide_border=true&custom_title=COMMIT+TIMELINE" />
+</a>
 
 </div>
 
@@ -342,23 +350,29 @@ motto: "Build. Understand. Improve."
 
 <div align="center">
 
-```
+<pre>
 ╔══════════════════════════════════════════════════════════════╗
 ║                   ░ NETWORK INTERFACES ░                     ║
 ╚══════════════════════════════════════════════════════════════╝
-```
+</pre>
 
-[![GitHub](https://img.shields.io/badge/[GIT]──GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0d1117)](https://github.com/omkar1122)
-[![LinkedIn](https://img.shields.io/badge/[NET]──LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00BFFF&labelColor=0d1117)](https://www.linkedin.com/in/omkar-jadiya-b92113336/)
-[![Discord](https://img.shields.io/badge/[IRC]──DISCORD-0d1117?style=for-the-badge&logo=discord&logoColor=7289DA&labelColor=0d1117)](https://discord.gg/3NPzakMrk)
+<a href="https://github.com/omkar1122">
+  <img src="https://img.shields.io/badge/GIT--GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=39FF14" />
+</a>
+<a href="https://www.linkedin.com/in/omkar-jadiya-b92113336/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00BFFF" />
+</a>
+<a href="https://discord.gg/3NPzakMrk">
+  <img src="https://img.shields.io/badge/DISCORD-0d1117?style=for-the-badge&logo=discord&logoColor=7289DA" />
+</a>
 
-```
+<pre>
 ┌─────────────────────────────────────────────────────────────┐
 │  > OPEN TO:  Internships · OSS Collab · Research · Builds   │
-│  > PING ME:  Always curious. Always learning. Always here.  │
-│  > MOTTO:    Build. Understand. Improve.              [EOF]  │
+│  > PING ME:  Always curious. Always learning.               │
+│  > MOTTO:    Build. Understand. Improve.             [EOF]  │
 └─────────────────────────────────────────────────────────────┘
-```
+</pre>
 
 </div>
 

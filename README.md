@@ -444,16 +444,45 @@ I value:
 
 ---
 
-## `07. GITHUB ACTIVITY`
+## `07 // MEMORY & SYSTEM DIAGNOSTICS`
+
+```text
+╔══════════════════════════════════════════════════════╗
+║  OMKAR WORKSTATION  /  GITHUB MONITOR  /  V1.0       ║
+╠══════════════════════════════════════════════════════╣
+║                                                      ║
+║  > INITIALIZING GITHUB CONNECTION...          [ OK ] ║
+║  > LOADING CONTRIBUTION DATA...                [ OK ] ║
+║  > READING REPOSITORY METRICS...               [ OK ] ║
+║  > SYSTEM STATUS: ONLINE                             ║
+║                                                      ║
+╚══════════════════════════════════════════════════════╝
+```
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=F3EBD7&title_color=356859&icon_color=AD7138&text_color=443D32" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=omkar1122&hide_border=true&background=F3EBD7&ring=AD7138&fire=AD7138&currStreakLabel=356859&sideLabels=356859&currStreakNum=443D32&sideNums=443D32&dates=827968" />
+  <img src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=false&border_color=39FF14&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&icon_color=FFB000&border_radius=0" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=omkar1122&hide_border=false&border_radius=0&background=071A0F&border=39FF14&stroke=1B5E20&ring=FFB000&fire=FFB000&currStreakNum=E8FFE8&sideNums=39FF14&currStreakLabel=39FF14&sideLabels=8FBF8F&dates=8FBF8F" width="49%" />
 </p>
 
+### `> LANGUAGE_MEMORY_MAP.exe`
+
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=F3EBD7&title_color=356859&text_color=443D32" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=false&border_color=39FF14&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&border_radius=0" width="55%" />
 </p>
+
+### `> CONTRIBUTION_PIXEL_GRID.exe`
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=071A0F&color=39FF14&line=FFB000&point=E8FFE8&area=true&area_color=1B5E20&hide_border=false&custom_title=GITHUB%20CONTRIBUTION%20TIMELINE" width="100%" />
+</p>
+
+```text
+╔══════════════════════════════════════════════════════╗
+║  END OF DIAGNOSTICS                                  ║
+║  CONNECTION: ESTABLISHED                             ║
+║  OPERATOR: OMKAR                                     ║
+╚══════════════════════════════════════════════════════╝
+```
 
 ---
 

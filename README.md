@@ -263,7 +263,7 @@ motto: "Build. Understand. Improve."
 
 ---
 
-<div align="center">
+ <div align="center">
 
 <pre>
 ╔══════════════════════════════════════════════════════════════╗
@@ -271,43 +271,9 @@ motto: "Build. Understand. Improve."
 ╚══════════════════════════════════════════════════════════════╝
 </pre>
 
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,go,rust,js,ts,bash,solidity,react,nextjs,nodejs,spring,django,fastapi,graphql,postgres,mysql,mongodb,redis,sqlite,firebase,supabase,aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,nginx,jenkins,pytorch,tensorflow,opencv,sklearn,numpy,pandas,git,github,linux,cmake,postman,figma,vscode,vim&theme=dark&perline=12" />
+
 </div>
-
-**`[01]` ── LANGUAGES**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,go,rust,js,ts,bash,solidity&theme=dark" />
-</p>
-
-**`[02]` ── FRAMEWORKS & WEB**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,django,graphql,redux,vite,electron,tauri&theme=dark" />
-</p>
-
-**`[03]` ── DATABASES**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,supabase,prisma&theme=dark" />
-</p>
-
-**`[04]` ── CLOUD & INFRASTRUCTURE**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,nginx,jenkins,grafana&theme=dark" />
-</p>
-
-**`[05]` ── AI & ML**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=dark" />
-</p>
-
-**`[06]` ── TOOLS**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,cmake,postman,figma,vscode,vim&theme=dark" />
-</p>
 
 ---
 

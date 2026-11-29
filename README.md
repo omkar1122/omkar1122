@@ -146,76 +146,112 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 -->
 
-# 🖥️ OMKAR JADIYA // DEVELOPER WORKSTATION
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=20&duration=3000&pause=1000&color=356859&center=true&vCenter=true&width=600&lines=SOFTWARE+ENGINEERING;SYSTEMS+%2F+AI+%2F+OPEN+SOURCE;BUILDING+THINGS+THAT+MATTER" />
-</p>
+<!-- OMKAR JADIYA // GITHUB PROFILE README -->
+<!-- ████████████████████████████████████████ -->
 
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-356859?style=for-the-badge&logo=gnometerminal&logoColor=white&labelColor=EDE5D0" />
-  <img src="https://img.shields.io/badge/USER-OMKAR-AD7138?style=for-the-badge&logo=github&logoColor=white&labelColor=EDE5D0" />
-  <img src="https://img.shields.io/badge/CAMPUS-BITS_PILANI-356859?style=for-the-badge&logo=academia&logoColor=white&labelColor=EDE5D0" />
-</p>
+<div align="center">
+
+```
+╔══════════════════════════════════════════════════════════════════╗
+║  ██████╗ ███╗   ███╗██╗  ██╗ █████╗ ██████╗                     ║
+║ ██╔═══██╗████╗ ████║██║ ██╔╝██╔══██╗██╔══██╗                    ║
+║ ██║   ██║██╔████╔██║█████╔╝ ███████║██████╔╝                    ║
+║ ██║   ██║██║╚██╔╝██║██╔═██╗ ██╔══██║██╔══██╗                    ║
+║ ╚██████╔╝██║ ╚═╝ ██║██║  ██╗██║  ██║██║  ██║                    ║
+║  ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  JADIYA           ║
+╠══════════════════════════════════════════════════════════════════╣
+║  SOFTWARE ENGINEER · BITS PILANI · BUILD. UNDERSTAND. IMPROVE.   ║
+╚══════════════════════════════════════════════════════════════════╝
+```
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=18&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=620&lines=%3E+INITIALIZING+DEVELOPER+PROFILE...;%3E+LOADING+SYSTEMS+%2F+AI+%2F+OPEN+SOURCE...;%3E+STATUS%3A+ALWAYS+BUILDING...;%3E+READY+FOR+COLLABORATION+%E2%96%88)](https://git.io/typing-svg)
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=flat-square&logo=gnometerminal&logoColor=black&labelColor=0a0a0a&color=39FF14" />
+<img src="https://img.shields.io/badge/NODE-BITS_PILANI-FFB000?style=flat-square&logo=academia&logoColor=black&labelColor=0a0a0a" />
+<img src="https://img.shields.io/badge/MODE-OPEN_SOURCE-00FFFF?style=flat-square&logo=github&logoColor=black&labelColor=0a0a0a" />
+<img src="https://komarev.com/ghpvc/?username=omkar1122&style=flat-square&color=39FF14&label=VISITORS&labelColor=0a0a0a" />
+
+</div>
+
+---
 
 <table>
 <tr>
-<td width="38%" valign="middle">
+<td width="40%" valign="top">
 
-<pre>
-101010101010101010101010101010101010101010101010
-10101010%%%=.:-:.               *@10101010101010
-1010#@###+.  .                  .@10101010101010
-@@@=##=.                        -@10101010101010
-@@@+-:.                        =%@10101010101010
-@@@*                           -@@10101010101010
-@@@+                    -=+**=  %@#1010101010101
-10@-                :.:*%##**#- %@#1010101010101
-10%=                 .:*%#%#*=+:%@*1010101010101
-10%=         .::..:--+#%%#+. .::*%+1010101010101
-10101%:     -=+-:..   .--:  . .-=+=*101010101010
-10101@%+    ==-...:   -:: :+   =**10101010101010
-10101@#=+-. -=-.=++++*=.**=+###*=*@1010101010101
-101010%+=-- =+*++*##*-:*#%#*****++@1010101010101
-10101%%#*--. =+*+++**=+--+=-+#%%=-@1010101010101
-10101010%*=-  :=*###+:...-:.  +* -@1010101010101
-10101010101%#   .-+*. .--==-==:. %@1010101010101
-10101010101%%#     :.=+=:   -.  =@@1010101010101
-101010101010@@#        :       -@@@1010101010101
-1010101010101%@+.             .=@@@1010101010101
-1010101010101@@%+==:.        ++%@@@@@10101010101
-10101010101010@@+++==---=+*#*+@@@@@@@@@@@@@10101
-1010101010101%@+++++++++**#=+@@@@@@@@@@@@@@@@@@@
-1010101010110@#:=*********=*@@@@@@@%@@@@@@@@@@@@
-101010101010@@@.-#**#***+=%@@@@@@%%%@@@@@@@@@@@@
-</pre>
-
-</td>
-<td width="62%" valign="middle">
-
-### 👾 PLAYER PROFILE
-
-```yaml
-name: Omkar Jadiya
-class: Software Engineer in progress
-education: BITS Pilani
-
-specialization:
-  - Backend Engineering
-  - Distributed Systems
-  - Artificial Intelligence
-  - Systems Programming
-  - Cloud Infrastructure
-
-quests:
-  - Open Source
-  - Developer Tools
-  - Scalable Systems
-
-motto: Build. Understand. Improve.
+```
+╔───────────────────────────────────────────────────────────────╗
+│  █▀▀█ █▀▀▀ █▀▀▀ █                                             │
+│  █──█ █──█ █──█ ▀                                             │
+│  ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ █                                             │
+╠───────────────────────────────────────────────────────────────╣
+│                                                               │
+│        101010101010101010101010101010101010101010101010       |
+│        10101010%%%=.:-:.               *@10101010101010       |
+│        1010#@###+.  .                  .@10101010101010       |
+│        @@@=##=.                        -@10101010101010       |
+│        @@@+-:.                        =%@10101010101010       |
+│        @@@*                           -@@10101010101010       |
+│        @@@+                    -=+**=  %@#1010101010101       |
+│        10@-                :.:*%##**#- %@#1010101010101       |
+│        10%=                 .:*%#%#*=+:%@*1010101010101       |
+│        10%=         .::..:--+#%%#+. .::*%+1010101010101       |
+│        10101%:     -=+-:..   .--:  . .-=+=*101010101010       |
+│        10101@%+    ==-...:   -:: :+   =**10101010101010       |
+│        10101@#=+-. -=-.=++++*=.**=+###*=*@1010101010101       |
+│        101010%+=-- =+*++*##*-:*#%#*****++@1010101010101       |
+│        10101%%#*--. =+*+++**=+--+=-+#%%=-@1010101010101       |
+│        10101010%*=-  :=*###+:...-:.  +* -@1010101010101       |
+│        10101010101%#   .-+*. .--==-==:. %@1010101010101       |
+│        10101010101%%#     :.=+=:   -.  =@@1010101010101       |
+│        101010101010@@#        :       -@@@1010101010101       |
+│        1010101010101%@+.             .=@@@1010101010101       |
+│        1010101010101@@%+==:.        ++%@@@@@10101010101       |
+│        10101010101010@@+++==---=+*#*+@@@@@@@@@@@@@10101       |
+│        1010101010101%@+++++++++**#=+@@@@@@@@@@@@@@@@@@@       |
+│        1010101010110@#:=*********=*@@@@@@@%@@@@@@@@@@@@       |
+│        101010101010@@@.-#**#***+=%@@@@@@%%%@@@@@@@@@@@@       |
+│                                                               │
+╠───────────────────────────────────────────────────────────────╣
+│  > OMKAR JADIYA                                               │
+│  > SWE IN PROGRESS                                            │
+│  > BITS PILANI                                                │
+╚───────────────────────────────────────────────────────────────╝
 ```
 
-Exploring technology from low-level computing to large-scale systems. I enjoy building software, understanding complex architectures and learning through practical engineering.
+</td>
+<td width="60%" valign="top">
+
+```yaml
+# ╔═══════════════════════════════╗
+# ║      PLAYER_PROFILE.yml       ║
+# ╚═══════════════════════════════╝
+
+entity:
+  handle   : "@omkar1122"
+  name     : "Omkar Jadiya"
+  class    : "Software Engineer [In-Progress]"
+  campus   : "BITS Pilani"
+  timezone : "IST (UTC+5:30)"
+
+specialization:
+  primary  : ["Backend", "Distributed Systems"]
+  secondary: ["AI/ML", "Systems Programming"]
+  infra    : ["Cloud", "DevOps", "Open Source"]
+
+active_quests:
+  - "[▓▓▓▓▓▓▓▓░░]  OSS Contributions"
+  - "[▓▓▓▓▓▓░░░░]  Scalable Systems"
+  - "[▓▓▓▓▓▓▓▓▓░]  Developer Tools"
+
+stats:
+  curiosity : ████████████ MAX
+  endurance : ███████████░ HIGH
+  teamwork  : ████████████ MAX
+
+motto: "Build. Understand. Improve."
+```
 
 </td>
 </tr>
@@ -223,67 +259,107 @@ Exploring technology from low-level computing to large-scale systems. I enjoy bu
 
 ---
 
-### 🧩 TECHNOLOGY INVENTORY
+<div align="center">
 
-**01 / Programming**
+```
+╔══════════════════════════════════════════════════════════════╗
+║                  ░ TECHNOLOGY INVENTORY ░                    ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+**`[01]` ── LANGUAGES**
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,go,rust,bash,solidity&theme=light" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,go,rust,js,ts,bash,solidity&theme=dark" />
 </p>
 
-**02 / Development**
+**`[02]` ── FRAMEWORKS & WEB**
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,django,fastapi,redux,graphql,vite,electron,tauri&theme=light" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,django,graphql,redux,vite,electron,tauri&theme=dark" />
 </p>
 
-**03 / Databases**
+**`[03]` ── DATABASES**
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,supabase,prisma&theme=light" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,supabase,prisma&theme=dark" />
 </p>
 
-**04 / Cloud & Infrastructure**
+**`[04]` ── CLOUD & INFRASTRUCTURE**
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,nginx,jenkins,prometheus,grafana&theme=light" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,nginx,jenkins,grafana&theme=dark" />
 </p>
 
-**05 / AI & Data**
+**`[05]` ── AI & ML**
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=light" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
+<img src="https://img.shields.io/badge/NumPy-0d1117?style=flat-square&logo=numpy&logoColor=4dabcf" />
+<img src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=e70488" />
 </p>
 
-**06 / Engineering Tools**
+**`[06]` ── TOOLS**
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,linux,cmake,postman,selenium,figma,vscode&theme=light" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,cmake,postman,figma,vscode,vim&theme=dark" />
 </p>
 
 ---
 
-### 📟 GITHUB CONTROL PANEL
+<div align="center">
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&icon_color=FFB000&border_radius=0" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&border_radius=0" />
-</p>
+```
+╔══════════════════════════════════════════════════════════════╗
+║                  ░ GITHUB CONTROL PANEL ░                    ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&ring_color=39FF14&border_radius=0&custom_title=SYSTEM+METRICS" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&border_radius=0&custom_title=LANGUAGE+DISTRIBUTION" />
+
+<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+
+</div>
 
 ---
 
-### 🌐 NETWORK CONNECTIONS
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/omkar1122"><img src="https://img.shields.io/badge/GitHub-356859?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/omkar-jadiya-b92113336/"><img src="https://img.shields.io/badge/LinkedIn-2867B2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://discord.gg/3NPzakMrk"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-</p>
+```
+╔══════════════════════════════════════════════════════════════╗
+║                   ░ ACTIVITY MATRIX ░                        ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
-<p align="center">
-  <b>🕹️ ALWAYS CURIOUS · ALWAYS LEARNING · ALWAYS BUILDING</b>
-</p>
+[![Omkar's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=omkar1122&bg_color=0d1117&color=39FF14&line=FFB000&point=ffffff&area=true&area_color=39FF14&hide_border=true&custom_title=COMMIT+TIMELINE)](https://github.com/omkar1122)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=omkar1122&style=flat-square&color=356859&label=VISITORS" />
-</p>
+</div>
+
+---
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════════════════════════╗
+║                   ░ NETWORK INTERFACES ░                     ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+[![GitHub](https://img.shields.io/badge/[GIT]──GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0d1117)](https://github.com/omkar1122)
+[![LinkedIn](https://img.shields.io/badge/[NET]──LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00BFFF&labelColor=0d1117)](https://www.linkedin.com/in/omkar-jadiya-b92113336/)
+[![Discord](https://img.shields.io/badge/[IRC]──DISCORD-0d1117?style=for-the-badge&logo=discord&logoColor=7289DA&labelColor=0d1117)](https://discord.gg/3NPzakMrk)
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│  > OPEN TO:  Internships · OSS Collab · Research · Builds   │
+│  > PING ME:  Always curious. Always learning. Always here.  │
+│  > MOTTO:    Build. Understand. Improve.              [EOF]  │
+└─────────────────────────────────────────────────────────────┘
+```
+
+</div>
+
+<!-- ████████████████ EOF // OMKAR JADIYA ████████████████ -->

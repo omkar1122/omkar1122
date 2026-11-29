@@ -139,6 +139,7 @@ $ echo "Always curious. Always building."
 [![](https://komarev.com/ghpvc/?username=omkar1122&icon=0&color=0)](https://visitcount.itsvg.in)
 
 Proudly created with GPRM ( https://gprm.itsvg.in ) 
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 -->
 <!--
   OMKAR.SYS
@@ -146,7 +147,6 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 -->
 
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 <!-- OMKAR JADIYA // GITHUB PROFILE README -->
 <!-- ████████████████████████████████████████ -->
 
@@ -367,7 +367,7 @@ motto: "Build. Understand. Improve."
 <a href="https://discord.gg/3NPzakMrk">
   <img src="https://img.shields.io/badge/DISCORD-0d1117?style=for-the-badge&logo=discord&logoColor=7289DA" />
 </a>
-
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 <pre>
 ┌─────────────────────────────────────────────────────────────┐
 │  > OPEN TO:  Internships · OSS Collab · Research · Builds   │

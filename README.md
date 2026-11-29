@@ -277,19 +277,24 @@ motto: "Build. Understand. Improve."
 
 ---
 
-### ░ GITHUB.EXE — SYSTEM STATUS
+### ░ SYSTEM STATUS ░
 
 <p align="center">
-  <a href="https://github.com/omkar1122">
-    <img height="105" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&icon_color=FFB000&hide=issues&custom_title=PLAYER+STATS" />
-  </a>
-  <a href="https://github.com/omkar1122">
-    <img height="105" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&custom_title=CODE+MIX" />
-  </a>
+  <img src="https://ghchart.rshah.org/39FF14/omkar1122" alt="Pixel contribution activity" width="90%" />
 </p>
 
 <p align="center">
-  <img height="90" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
+  <img src="https://img.shields.io/badge/●_SYSTEM-ONLINE-16351F?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/USER-OMKAR-16351F?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/ENVIRONMENT-GITHUB-16351F?style=flat-square&labelColor=0D1117" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=B7E4C7&icon_color=FFB000&hide_title=true&hide=issues,contribs&card_width=250" height="100" />
+</p>
+
+<p align="center">
+  <sub>▰▰▰▰▰ SYSTEM READY ▰▰▰▰▰</sub>
 </p>
 
 ### ░ COMMIT.PIXEL — ACTIVITY

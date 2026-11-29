@@ -108,12 +108,6 @@ Learning, experimenting, building, and occasionally
 breaking things to understand them better.
 ```
 
-### `$ cat contact.txt`
-
-- GitHub: [@omkar1122](https://github.com/omkar1122)
-- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/)
-- Email: your-email@example.com
-
 ---
 
 ### `$ github --stats`

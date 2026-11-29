@@ -146,12 +146,16 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 -->
 
-# `C:\OMKAR> SYSTEM PROFILE`
+# 🖥️ OMKAR JADIYA // DEVELOPER WORKSTATION
 
 <p align="center">
-  <img src="https://img.shields.io/badge/WORKSTATION-ONLINE-39FF14?style=flat-square&labelColor=071A0F" />
-  <img src="https://img.shields.io/badge/OPERATOR-OMKAR-FFB000?style=flat-square&labelColor=071A0F" />
-  <img src="https://img.shields.io/badge/BITS-PILANI-39FF14?style=flat-square&labelColor=071A0F" />
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=20&duration=3000&pause=1000&color=356859&center=true&vCenter=true&width=600&lines=SOFTWARE+ENGINEERING;SYSTEMS+%2F+AI+%2F+OPEN+SOURCE;BUILDING+THINGS+THAT+MATTER" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-356859?style=for-the-badge&logo=gnometerminal&logoColor=white&labelColor=EDE5D0" />
+  <img src="https://img.shields.io/badge/USER-OMKAR-AD7138?style=for-the-badge&logo=github&logoColor=white&labelColor=EDE5D0" />
+  <img src="https://img.shields.io/badge/CAMPUS-BITS_PILANI-356859?style=for-the-badge&logo=academia&logoColor=white&labelColor=EDE5D0" />
 </p>
 
 <table>
@@ -189,30 +193,29 @@ Proudly created with GPRM ( https://gprm.itsvg.in )
 </td>
 <td width="62%" valign="middle">
 
-### `OMKAR JADIYA`
+### 👾 PLAYER PROFILE
 
 ```yaml
-role: Computer Science Student
+name: Omkar Jadiya
+class: Software Engineer in progress
 education: BITS Pilani
 
-focus:
-  - Software Engineering
-  - Backend & Distributed Systems
-  - AI & Systems Programming
+specialization:
+  - Backend Engineering
+  - Distributed Systems
+  - Artificial Intelligence
+  - Systems Programming
   - Cloud Infrastructure
-  - Open Source
 
-mindset: Build. Understand. Improve.
-status: Always learning...
+quests:
+  - Open Source
+  - Developer Tools
+  - Scalable Systems
+
+motto: Build. Understand. Improve.
 ```
 
-**ABOUT**
-
-Exploring how technology works, from low-level computing to large-scale systems. Interested in building software, understanding complex architectures and contributing to useful projects.
-
-**CURRENT INTERESTS**
-
-`Engineering` `Open Source` `AI` `Systems` `Infrastructure`
+Exploring technology from low-level computing to large-scale systems. I enjoy building software, understanding complex architectures and learning through practical engineering.
 
 </td>
 </tr>
@@ -220,23 +223,67 @@ Exploring how technology works, from low-level computing to large-scale systems.
 
 ---
 
-### `> GITHUB SYSTEM MONITOR`
+### 🧩 TECHNOLOGY INVENTORY
+
+**01 / Programming**
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,go,rust,bash,solidity&theme=light" />
+</p>
+
+**02 / Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,django,fastapi,redux,graphql,vite,electron,tauri&theme=light" />
+</p>
+
+**03 / Databases**
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,supabase,prisma&theme=light" />
+</p>
+
+**04 / Cloud & Infrastructure**
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,docker,kubernetes,terraform,ansible,nginx,jenkins,prometheus,grafana&theme=light" />
+</p>
+
+**05 / AI & Data**
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=light" />
+</p>
+
+**06 / Engineering Tools**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,cmake,postman,selenium,figma,vscode&theme=light" />
+</p>
+
+---
+
+### 📟 GITHUB CONTROL PANEL
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&border_color=39FF14&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&icon_color=FFB000&border_radius=0" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&border_color=39FF14&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&border_radius=0" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=omkar1122&show_icons=true&hide_border=true&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&icon_color=FFB000&border_radius=0" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar1122&layout=compact&hide_border=true&bg_color=071A0F&title_color=39FF14&text_color=B7E4C7&border_radius=0" />
+</p>
+
+---
+
+### 🌐 NETWORK CONNECTIONS
+
+<p align="center">
+  <a href="https://github.com/omkar1122"><img src="https://img.shields.io/badge/GitHub-356859?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/omkar-jadiya-b92113336/"><img src="https://img.shields.io/badge/LinkedIn-2867B2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://discord.gg/3NPzakMrk"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LANGUAGES-C%20%7C%20C%2B%2B%20%7C%20PYTHON%20%7C%20JAVA%20%7C%20JS%20%7C%20TS%20%7C%20GO%20%7C%20RUST-356859?style=flat-square&labelColor=071A0F" />
+  <b>🕹️ ALWAYS CURIOUS · ALWAYS LEARNING · ALWAYS BUILDING</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/omkar1122">GITHUB</a> ·
-  <a href="https://www.linkedin.com/in/omkar-jadiya-b92113336/">LINKEDIN</a> ·
-  <a href="https://discord.gg/3NPzakMrk">DISCORD</a>
-</p>
-
-<p align="center">
-  <code>Always curious. Always learning. Always building.</code>
+  <img src="https://komarev.com/ghpvc/?username=omkar1122&style=flat-square&color=356859&label=VISITORS" />
 </p>

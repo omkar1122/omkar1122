@@ -3,8 +3,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <!-- <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" /> -->
-  <img alt="Omkar_JD GitHub profile" src="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="Omkar1122's GitHub profile" src="dark_mode.svg" />
 </picture>
 
 <table width="100%">

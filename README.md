@@ -1,6 +1,4 @@
-<!-- ████████████████████████████████████████ -->
-
-<div align="center">
+<!-- ████████████████████<div align="center">
 
 ```
 ╔══════════════════════════════════════════════════════════════════╗
@@ -115,7 +113,9 @@ motto: "Build. Understand. Improve."
 
 <p align="center">
 <img width="75%" src="https://streak-stats.demolab.com/?user=omkar1122&theme=dark&hide_border=true&background=0d1117&ring=39FF14&fire=FFB000&currStreakLabel=39FF14&sideLabels=39FF14&dates=c9d1d9&stroke=39FF14" />
-</p>
+</p>████████████████████ -->
+
+
 
 <!-- GITHUB CONTROL PANEL -->
 

@@ -257,7 +257,7 @@
 
     <text x="252" y="103" font-size="16">
       <tspan fill="#ffa657">. Education: </tspan>
-      <tspan fill="#484f58">........................</tspan>
+      <tspan fill="#484f58">....................</tspan>
       <tspan fill="#c9d1d9"> Bachelor's degrees in CS (BITS PILANI)</tspan>
     </text>
 
@@ -297,7 +297,7 @@
     <g font-size="13">
       <text x="252" y="273">
         <tspan fill="#ffa657">Languages </tspan>
-        <tspan fill="#c9d1d9">Python · Java · C/C++ · JS/TS · PHP · SQL</tspan>
+        <tspan fill="#c9d1d9">Python · Java · C/C++ · Rust · JS/TS · SQL</tspan>
       </text>
       <text x="252" y="290">
         <tspan fill="#ffa657">CS Core </tspan>
@@ -309,7 +309,7 @@
       </text>
       <text x="252" y="324">
         <tspan fill="#ffa657">Backend </tspan>
-        <tspan fill="#c9d1d9">Node · Express · Spring · Django · FastAPI</tspan>
+        <tspan fill="#c9d1d9">Express · Spring · Django · FastAPI</tspan>
       </text>
     </g>
 
@@ -321,7 +321,7 @@
       </text>
       <text x="610" y="290">
         <tspan fill="#ffa657">AI Stack </tspan>
-        <tspan fill="#c9d1d9">PyTorch · TensorFlow · LangChain · CrewAI</tspan>
+        <tspan fill="#c9d1d9">PyTorch · LangChain · Google-ADK</tspan>
       </text>
       <text x="610" y="307">
         <tspan fill="#ffa657">Cloud </tspan>

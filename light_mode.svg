@@ -1,9 +1,8 @@
-
 <svg xmlns="http://www.w3.org/2000/svg"
      width="1050" height="556"
      viewBox="0 0 1050 556"
      role="img"
-     aria-label="Omkar Jadiya animated white cyber profile card">
+     aria-label="Omkar Jadiya animated white cyber profile card" xmlns:c2pa="http://c2pa.org/manifest">
 
   <title>Omkar Jadiya - White Mode Developer Profile</title>
 
@@ -141,38 +140,90 @@
         x="2" y="122" width="1046" height="432"
         rx="9"/>
 
-  <!-- ORIGINAL ASCII PORTRAIT: 24 ORIGINAL LINES -->
-  <g class="portrait"
-     transform="translate(8 125) scale(0.66)"
-     fill="#24292f"
-     font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace"
-     font-size="16px"
-     font-weight="400">
-
-    <text x="24" y="40" xml:space="preserve">         @@=.:-:.             @</text>
-    <text x="24" y="60" xml:space="preserve">       @@#+.:=.               %@</text>
-    <text x="24" y="80" xml:space="preserve">     @@=.                      |@</text>
-    <text x="24" y="100" xml:space="preserve">    @@:.                       =@@</text>
-    <text x="24" y="120" xml:space="preserve">   @%+                         -@@@</text>
-    <text x="24" y="140" xml:space="preserve">  @+                    -=+**=  %@@</text>
-    <text x="24" y="160" xml:space="preserve">  @-                :.:*%##**#- %@@</text>
-    <text x="24" y="180" xml:space="preserve">  @=                 .:*%#%#*=+:@@</text>
-    <text x="24" y="200" xml:space="preserve">  @=         .::..:--+#%%#+--.::*%@</text>
-    <text x="24" y="220" xml:space="preserve">   @@%:     -=+-:..   .--:  . .-=+@</text>
-    <text x="24" y="240" xml:space="preserve">     @%+    ==-...:   -:: :+   =**@</text>
-    <text x="24" y="260" xml:space="preserve">     @#=+-. -=-.=++++*=.**=+###*=*@</text>
-    <text x="24" y="280" xml:space="preserve">     @@+=-- =+*++*##*-:*#%#*****++@</text>
-    <text x="24" y="300" xml:space="preserve">      @#*--. =+*+++**=+--+=-+#%%=-@</text>
-    <text x="24" y="320" xml:space="preserve">        @*=-  :=*###+:...-:.  +* -@</text>
-    <text x="24" y="340" xml:space="preserve">          @@#   .-+*. .--==-==:. @</text>
-    <text x="24" y="360" xml:space="preserve">           @@#     :.=+=:   -.  =@</text>
-    <text x="24" y="380" xml:space="preserve">             @#        :       -@@</text>
-    <text x="24" y="400" xml:space="preserve">             @@+.             .=@@@</text>
-    <text x="24" y="420" xml:space="preserve">           @@@@%+==:.        ++%@@@@@</text>
-    <text x="24" y="440" xml:space="preserve">      @@@@@@@@@@+++==---=+*#*+@@@@@@@@@@@@@</text>
-    <text x="24" y="460" xml:space="preserve">    @@@@@@@@@@@+++++++++**#=+@@@@@@@@@@@@@@@@@@@</text>
-    <text x="24" y="480" xml:space="preserve">@@@@@@@%@@@@@@#:=*********=*@@@@@@@%@@@@@@@@@@@@</text>
-    <text x="24" y="500" xml:space="preserve">@@@@@@@%%%@@@@@.-#**#***+=%@@@@@@%%%@@@@@@@@@@@@</text>
+  <!-- ASCII PORTRAIT (generated from photo, fitted to the left panel) -->
+  <g class="portrait" transform="translate(62.42 128.00) scale(1.0024)" fill="#24292f"
+     font-family="Consolas, Menlo, DejaVu Sans Mono, Liberation Mono, monospace" font-size="4.5" font-weight="bold">
+    <text x="6" y="11.0" textLength="199.8" lengthAdjust="spacing" xml:space="preserve">                                      %#*=++*=--:::+=-..::...-.....:-===-+</text>
+    <text x="6" y="16.0" textLength="218.7" lengthAdjust="spacing" xml:space="preserve">                                +:::==:.....-==.:+::==:::.::-=**=*##%%##+=*%@@@#*</text>
+    <text x="6" y="21.0" textLength="248.4" lengthAdjust="spacing" xml:space="preserve">                              =:=**++*++=------=*#+-: ..  :--+=+*%%++****%@@@@@@@@@@%%@%%%%#</text>
+    <text x="6" y="26.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">                            -=#*++#%#+#*+====-=-::--=-=#%@@@@@@@@@@@#+*%@@@@@@@@@@@@@@@@@@@@#:</text>
+    <text x="6" y="31.0" textLength="259.2" lengthAdjust="spacing" xml:space="preserve">                        :-+%%%%#*+=-*@%+*%**#*##%@@@@@###%@@@@@@@@@@@@@@@@%@@@@@@@@@@@@@@@@@@%+-</text>
+    <text x="6" y="36.0" textLength="261.9" lengthAdjust="spacing" xml:space="preserve">                    :.=+=:*%%+++#%%@%+==++*#%%@@@@@@@@@@@@@@@@@@@@@@##@@@@@@@@@@@@@@@@@@@@@@@@%=+</text>
+    <text x="6" y="41.0" textLength="264.6" lengthAdjust="spacing" xml:space="preserve">                 =:..+-:++=+*%@@@%+-+%%@@@@@@@@@@@@@@@@@@@@%#**%@@@@@@@@@@@%@@@@@@@@@@@@@@@@@@@%-+</text>
+    <text x="6" y="46.0" textLength="264.6" lengthAdjust="spacing" xml:space="preserve">                  .+*++=-*@@@@@@*+#%+=#@@@@@@@@@@@%%%%###%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@==</text>
+    <text x="6" y="51.0" textLength="267.3" lengthAdjust="spacing" xml:space="preserve">              :.:+*-:::*@@@@@@%=+%**%@@@@@@@@@@@@@@#*#%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@===</text>
+    <text x="6" y="56.0" textLength="264.6" lengthAdjust="spacing" xml:space="preserve">             :=*+:-*=*@@@@@@#+=%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@=-</text>
+    <text x="6" y="61.0" textLength="264.6" lengthAdjust="spacing" xml:space="preserve">         ..:**--**-=%@@@%*++#@%@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%=+</text>
+    <text x="6" y="66.0" textLength="264.6" lengthAdjust="spacing" xml:space="preserve">       .:-+*-+%@+-#@@@%=-*@@##%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%+</text>
+    <text x="6" y="71.0" textLength="261.9" lengthAdjust="spacing" xml:space="preserve">      ..-#=+@@@#+%@@@%*%@@%*%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*</text>
+    <text x="6" y="76.0" textLength="259.2" lengthAdjust="spacing" xml:space="preserve">     :+*%-=@@@#%@@@%*%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#</text>
+    <text x="6" y="81.0" textLength="256.5" lengthAdjust="spacing" xml:space="preserve">    :#%@-:@@@%#@@@@%#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+</text>
+    <text x="6" y="86.0" textLength="251.1" lengthAdjust="spacing" xml:space="preserve">  .-%%@*-%@@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%</text>
+    <text x="6" y="91.0" textLength="248.4" lengthAdjust="spacing" xml:space="preserve"> #.#%@##%+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%=#@</text>
+    <text x="6" y="96.0" textLength="248.4" lengthAdjust="spacing" xml:space="preserve"> #=%%@=%**@@@@@@@@@@@@@%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+*@</text>
+    <text x="6" y="101.0" textLength="248.4" lengthAdjust="spacing" xml:space="preserve">@*+@@*#%%@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="6" y="106.0" textLength="251.1" lengthAdjust="spacing" xml:space="preserve">@-#@@=@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#</text>
+    <text x="6" y="111.0" textLength="251.1" lengthAdjust="spacing" xml:space="preserve">@:%@@%@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%###%@@@@@@@@@</text>
+    <text x="6" y="116.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">%:%@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%##**+++==+*%@@@@@@@@</text>
+    <text x="6" y="121.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">%-@@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%*++====-=---=++#@@@@@@@</text>
+    <text x="6" y="126.0" textLength="256.5" lengthAdjust="spacing" xml:space="preserve">%#@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%##*++====-----:---==+@@@@@@#</text>
+    <text x="6" y="131.0" textLength="256.5" lengthAdjust="spacing" xml:space="preserve">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*=%#-=------:::::::::----=*@@@@@*</text>
+    <text x="6" y="136.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%@%%@@.:@:.::.......::::::::::--=%@@@@</text>
+    <text x="6" y="141.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%*#@*+@@ :@  ...........:::::-:----*@@@@</text>
+    <text x="6" y="146.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#+*#%-=@@ -%       ......:::::-::----#@@@</text>
+    <text x="6" y="151.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*++@%:*%@ -@       .......::::::----:=%@@</text>
+    <text x="6" y="156.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve"> @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%@@%#*@@++#@-:@: .     ......::::::::---:+@@</text>
+    <text x="6" y="161.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%@@@%@@@**@* #*:.   .   ........:::::---:#@</text>
+    <text x="6" y="166.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%@@%@@@@@@@@@@@####+-..          ...::-====---:=@</text>
+    <text x="6" y="171.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%**##%@@@@%=...              .:=*#%@@@%*+-.#</text>
+    <text x="6" y="176.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">   *@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##%@@@@@@@@@@@@@@@*----..::.              . :=#%@@@@@@@@@@@*=</text>
+    <text x="6" y="181.0" textLength="256.5" lengthAdjust="spacing" xml:space="preserve">    #@@@@@@@@@@@@@@@@@@@@@@@@@@%#**+==+++**#*=-:::::-::......            .:=*%@@@@@@@%#**##%@%#</text>
+    <text x="6" y="186.0" textLength="261.9" lengthAdjust="spacing" xml:space="preserve">     +@@@@@@@@@@@@@@@@@@@@@@@@@@*++=--::::::=+****###***++----::...   . :=+#%@@@@#*=-=-:::::=+#=.</text>
+    <text x="6" y="191.0" textLength="275.4" lengthAdjust="spacing" xml:space="preserve">       *@@@@@@@@@@@@@@@@@@@@@%%#++=----::+*%@@@@@@@@@@@@@@@@@%*=---:::::-=+#%#*+-=+**=+*******#%%=.  =</text>
+    <text x="6" y="196.0" textLength="278.1" lengthAdjust="spacing" xml:space="preserve">         %@@@@@@@@@@@@@@@@@%*=======---*%@@@@@@@@@@@@@@@@@@@@@%*+=-:::--=+###%%%%%%@@@%%%#+---=*=*%*. +</text>
+    <text x="6" y="201.0" textLength="280.8" lengthAdjust="spacing" xml:space="preserve">           %@@@@@@@@@@@@@@@#=======--+%@@@%%%#+===--=-=***#%%%####**%@@@@@@@@@%%%=%@@@@@@@@#+++#+ :%%##%</text>
+    <text x="6" y="206.0" textLength="275.4" lengthAdjust="spacing" xml:space="preserve">             #@@@@@@@@@@@@@*========*%%##++=----==*##@@@@@@####%@#=+***%#%@%%%#=---@@%%%%%#*++##*: :@%</text>
+    <text x="6" y="211.0" textLength="275.4" lengthAdjust="spacing" xml:space="preserve">              %@@@@@@@@@@@@#+======++++==--+##%%@%#@+#@@%@@@%%#=:**.::-*+%#=##*#*+++==++*###%%*=*- .@-</text>
+    <text x="6" y="216.0" textLength="275.4" lengthAdjust="spacing" xml:space="preserve">               @@@@@@@@@@@@#+=====++++++*%@%%%@#- -%@@@%#@@@@#*+=:+#++#@@@+-+*+++++===----+##++++= .%.</text>
+    <text x="6" y="221.0" textLength="272.7" lengthAdjust="spacing" xml:space="preserve">               :*%@@@%%*****%%#+==++*##%@%#%%%%##++#%*%%#%###**+=::@#=:-+@#.-====-:::::::::++---=#..#</text>
+    <text x="6" y="226.0" textLength="272.7" lengthAdjust="spacing" xml:space="preserve">             %%+:+#%%%%@@@@%+*###%++***%*===++++*+++++++++##*++=-:-@-::::=@+ ::::::::::::::-+-:--#:+-</text>
+    <text x="6" y="231.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">            +*#=:*#***+*@@@%-:-----+#%@@*+++==--:::::::--==-:::.:##%.::::.-%+.::::::::::..::==:----#</text>
+    <text x="6" y="236.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">            =+*:.=*#*##=#@@@+=---::::..%+=++++==--:::::::::....-%#%:.::::...**..............-+-:.:%.</text>
+    <text x="6" y="241.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">            =+#- :-+-+%*+@@@*===----::.=+ :::::::::::::::----:-%#%: .::..... -%=.         ..-+:.-*--</text>
+    <text x="6" y="246.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">            ++#*.:-=%@@%=%@@#+===---::. #: ................:=###%-......      .+#*=:        .:=*- -%</text>
+    <text x="6" y="251.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">             +##.=%%##@%-*@@#=-==---:::.:#. ........      :==+@#::.....          :=#*#*+++=++=: ..=%</text>
+    <text x="6" y="256.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">              *%==%#=#*::-@@%=-==----::. -*. ......      .-=%%=  ......  .  ..     -=---:.   .....=%</text>
+    <text x="6" y="261.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">               *+-%%#*-=+:#@@*===-----::. :#+.  ..      -+#%%.     .:::.....:=+*#=.          ....-#%</text>
+    <text x="6" y="266.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">                =:+%@%#@@-=@@%*====-----::..:===----=+**-=#%%--++*##*+=-:----===:             ...*@@</text>
+    <text x="6" y="271.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">                 ==-=: *@%+@@@%*====--:-:--=======-:..    :=++*%%##+=+*##*+-+#+::. ..        ...-%@@</text>
+    <text x="6" y="276.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">                  =+**=::-*@@@@%#+=====-----:..                 :==++++*=:##@@@@@@%%#*=:.    ..=#%@@</text>
+    <text x="6" y="281.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">                   :=+***##=@@@@%#**++--:::::......       ...:==*%%@@@@%+-%@%@@@@@@@@@@%=....:-#@@@%</text>
+    <text x="6" y="286.0" textLength="270.0" lengthAdjust="spacing" xml:space="preserve">                     :==#%+:*@@@@@%##++=-::::-.....    .:=+#%@@@@@@@%#+**#*-.-=--=+%@@@@%:..:=+@@@@%</text>
+    <text x="6" y="291.0" textLength="267.3" lengthAdjust="spacing" xml:space="preserve">                      :.#+:+%@@@@@@%%##*+=---:.....   .-*@@@@@@@#*==+*###++#%%####*+%@@@%+-:-**@@@@</text>
+    <text x="6" y="296.0" textLength="267.3" lengthAdjust="spacing" xml:space="preserve">                       -.:+*=:%@@@@@@%%%#*+=-::.......-%@@@@@%+=+#%@%%%%@%%%%%%%##%@@+=@%=--+%@@@@@</text>
+    <text x="6" y="301.0" textLength="267.3" lengthAdjust="spacing" xml:space="preserve">                               @@@@@@@@%%%%@#+=:::....-%@@@@@%%@%#**+=---==--:-+*###+--#@+-+*%@@@@*</text>
+    <text x="6" y="306.0" textLength="264.6" lengthAdjust="spacing" xml:space="preserve">                                @@@@@@@@@@@@%#**=-:::.:#@%*#@@@%#**++==-:-----+**+=--==*@#*#%@@@@@</text>
+    <text x="6" y="311.0" textLength="264.6" lengthAdjust="spacing" xml:space="preserve">                                 @@@@@@@@@@@@@@%%=-=-:.+@*:====+++***++****###*+++==--=*@@@@@@@@@+</text>
+    <text x="6" y="316.0" textLength="261.9" lengthAdjust="spacing" xml:space="preserve">                                 %@@@@@@@@@@@@@@%#*++::#@%*=----==+*#%%%@@@@@@@@@##+=+*#@@@@@@@@%</text>
+    <text x="6" y="321.0" textLength="259.2" lengthAdjust="spacing" xml:space="preserve">                                  *@@@@@@@@@@@@@@@%#*++%%*+=--=+*#%%@@@@@@@@@@@@%##***#@@@@@@@@@</text>
+    <text x="6" y="326.0" textLength="259.2" lengthAdjust="spacing" xml:space="preserve">                                   #@@@@@@@@@@@@@@@@%%@@@%*=++++++++**#%@@@@@@@@@#*#%%@@@@@@@@@%</text>
+    <text x="6" y="331.0" textLength="256.5" lengthAdjust="spacing" xml:space="preserve">                                   :+%@@@@@@@@@@@@@@@@@@@@@@%#++====+*#%@@@@@@@@@@%%%%@@@@@@@@@</text>
+    <text x="6" y="336.0" textLength="256.5" lengthAdjust="spacing" xml:space="preserve">                                    +=%@@@@@@@@@@@@@@@@@@@@@@@%*+===*%%@@@@@@@@@@@@@@@@@@@@@@%#</text>
+    <text x="6" y="341.0" textLength="264.6" lengthAdjust="spacing" xml:space="preserve">                                    :=+%@@@@@@@@@@@@@@@@@@@@@@@@%*+#@@@@@@@@@@@@@@@@@@@@@@@@*  ...</text>
+    <text x="6" y="346.0" textLength="261.9" lengthAdjust="spacing" xml:space="preserve">                                     -=+#@@@@@@@@@@@@@@@@@@@@@@@@@%@@@@@@@@@@@@@@@@@@@@@@@@@: .=+</text>
+    <text x="6" y="351.0" textLength="261.9" lengthAdjust="spacing" xml:space="preserve">                                     .=++*#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-:+*.</text>
+    <text x="6" y="356.0" textLength="259.2" lengthAdjust="spacing" xml:space="preserve">                                      :=+*##%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#+=+*.</text>
+    <text x="6" y="361.0" textLength="256.5" lengthAdjust="spacing" xml:space="preserve">                                       -++***####%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#+--#*.</text>
+    <text x="6" y="366.0" textLength="253.8" lengthAdjust="spacing" xml:space="preserve">                                       .=====+++**####################################*=::-*+.</text>
+    <text x="6" y="371.0" textLength="248.4" lengthAdjust="spacing" xml:space="preserve">                                        --=======+*******###########################*=..::++</text>
+    <text x="6" y="376.0" textLength="294.3" lengthAdjust="spacing" xml:space="preserve">                                        .---------=+++****************************+=:....-+.                .</text>
+    <text x="6" y="381.0" textLength="245.7" lengthAdjust="spacing" xml:space="preserve">                                         ::::--------====++++++++******++*+++++-:::.....:=.</text>
+    <text x="6" y="386.0" textLength="243.0" lengthAdjust="spacing" xml:space="preserve">                                         .-::::::::-------======+++++=---=-:::........ :=.</text>
+    <text x="6" y="391.0" textLength="237.6" lengthAdjust="spacing" xml:space="preserve">                                        . -::::::::::::-------====------::::......... :-</text>
+    <text x="6" y="396.0" textLength="302.4" lengthAdjust="spacing" xml:space="preserve">                                      .  .::.::::::::::::::::---::::::::............ :-                       :.</text>
+    <text x="6" y="401.0" textLength="299.7" lengthAdjust="spacing" xml:space="preserve">                                        ............::::::::::::::::............... -:                        :</text>
+    <text x="6" y="406.0" textLength="299.7" lengthAdjust="spacing" xml:space="preserve">                                       .......................................... .:.                        ..</text>
+    <text x="6" y="411.0" textLength="297.0" lengthAdjust="spacing" xml:space="preserve">                                       .................................         .:.                         :</text>
   </g>
 
   <!-- PROFILE INFORMATION -->
@@ -302,5 +353,4 @@
         width="7" height="13"
         rx="1"
         fill="#0969da"/>
-
 </svg>

@@ -306,9 +306,9 @@
     <text x="252" y="148" font-size="18.5" fill="#245a9b" letter-spacing="1.22">TECH STACK &amp; TOOLING</text>
     <line x1="252" y1="157" x2="1125" y2="157" stroke="#cbd4df" stroke-width="1"/>
     <g font-size="16.2" word-spacing="1.6" font-weight="normal" fill="#1c2733" letter-spacing="0.05">
-      <text x="252" y="173"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">LANGUAGES</tspan><tspan dx="9">  Python · Java · C/C++ · JavaScript · TypeScript · SQL</tspan></text>
+      <text x="252" y="173"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">LANGUAGES</tspan><tspan dx="9">  Python · Java · C/C++ · TypeScript · SQL</tspan></text>
       <text x="252" y="191"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">WEB / BACKEND</tspan><tspan dx="9">  React · Tailwind · Node.js · Express · Spring Boot · FastAPI</tspan></text>
-      <text x="252" y="209"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">DATABASES</tspan><tspan dx="9">  PostgreSQL · MySQL · MongoDB · Redis · Prisma</tspan></text>
+      <text x="252" y="209"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">STORAGE / DB</tspan><tspan dx="9">  PostgreSQL · MySQL · MongoDB · Redis · Prisma · S3</tspan></text>
       <text x="252" y="227"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">DATA / SYSTEMS</tspan><tspan dx="9">  Kafka · RabbitMQ · gRPC · ETL · Data Pipelines · Async</tspan></text>
       <text x="252" y="245"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">AI / AGENTS</tspan><tspan dx="9">  PyTorch · Hugging Face · LangGraph · CrewAI · OpenAI API · RAG</tspan></text>
       <text x="252" y="263"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">AUTOMATION</tspan><tspan dx="9">  OpenClaw · Hermes Agent · n8n · Make · Zapier</tspan></text>
@@ -319,20 +319,20 @@
     <text x="252" y="352" font-size="18.5" fill="#245a9b" letter-spacing="1.22">SOFT SKILLS</text>
     <line x1="252" y1="361" x2="1125" y2="361" stroke="#cbd4df" stroke-width="1"/>
     <g font-size="16.6" word-spacing="1.8">
-      <text x="252" y="382"><tspan fill="#b45f19">THINKING</tspan><tspan dx="9" fill="#1c2733">  Critical Thinking · Problem Solving · Logical Reasoning · Research · Data Analysis</tspan></text>
-      <text x="252" y="403"><tspan fill="#b45f19">BUSINESS</tspan><tspan dx="9" fill="#1c2733">  Entrepreneurship · Business Strategy · Product Development · SaaS · Market Research</tspan></text>
-      <text x="252" y="424"><tspan fill="#b45f19">LEADERSHIP</tspan><tspan dx="9" fill="#1c2733">  Project Management · Strategic Planning · Leadership · Decision Making · Teamwork</tspan></text>
-      <text x="252" y="445"><tspan fill="#b45f19">COMMUNICATION</tspan><tspan dx="9" fill="#1c2733">  Technical Writing · Documentation · Presentation · Communication · Negotiation</tspan></text>
-      <text x="252" y="466"><tspan fill="#b45f19">PERSONAL</tspan><tspan dx="9" fill="#1c2733">  Self-Learning · Adaptability · Ownership · Time Management · Continuous Improvement</tspan></text>
+      <text x="252" y="382"><tspan fill="#b45f19">THINKING</tspan><tspan dx="9" fill="#1c2733">  Critical Thinking · Logical Reasoning · Research · Data Analysis</tspan></text>
+      <text x="252" y="403"><tspan fill="#b45f19">BUSINESS</tspan><tspan dx="9" fill="#1c2733">  Entrepreneurship · Business Strategy · Product Development · Market Research</tspan></text>
+      <text x="252" y="424"><tspan fill="#b45f19">LEADERSHIP</tspan><tspan dx="9" fill="#1c2733">  Project Management · Strategic Planning · Leadership · Decision Making</tspan></text>
+      <text x="252" y="445"><tspan fill="#b45f19">COMMUNICATION</tspan><tspan dx="9" fill="#1c2733">  Technical Writing · Documentation · Communication · Negotiation</tspan></text>
+      <text x="252" y="466"><tspan fill="#b45f19">PERSONAL</tspan><tspan dx="9" fill="#1c2733">  Self-Learning · Adaptability · Ownership · Time Management</tspan></text>
     </g>
 
     <!-- Focus areas: grouped by engineering direction, kept concise -->
     <text x="252" y="510" font-size="18.5" fill="#245a9b" letter-spacing="1.22">FOCUS AREAS</text>
     <line x1="252" y1="519" x2="1125" y2="519" stroke="#cbd4df" stroke-width="1"/>
     <g font-size="13.8" fill="#1c2733">
-      <text x="252" y="542"><tspan fill="#b45f19">ENGINEERING</tspan><tspan dx="9">  Software · Distributed Systems · Systems Programming</tspan></text>
+      <text x="252" y="542"><tspan fill="#b45f19">ENGINEERING</tspan><tspan dx="9">  Distributed Systems · Systems Programming · Full Stack</tspan></text>
       <text x="252" y="565"><tspan fill="#b45f19">AI &amp; DATA</tspan><tspan dx="9">  AI Engineering · Machine Learning · Data Engineering</tspan></text>
-      <text x="252" y="588"><tspan fill="#b45f19">QUANT &amp; BUILDING</tspan><tspan dx="9">  Quant Finance · HFT · Algorithmic Trading · Product Development</tspan></text>
+      <text x="252" y="588"><tspan fill="#b45f19">QUANT &amp; BUILDING</tspan><tspan dx="9">  Quant Finance · HFT · Product Development</tspan></text>
     </g>
     <!-- Contact: directly follows Focus Areas -->
     <text x="252" y="635" font-size="18.5" fill="#245a9b" letter-spacing="1.22">CONTACT</text>

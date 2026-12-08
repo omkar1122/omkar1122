@@ -307,7 +307,7 @@
     <g font-size="16.2" word-spacing="1.6" font-weight="normal" fill="#c9d1d9" letter-spacing="0.05">
       <text x="252" y="173"><tspan fill="#d2a8ff" font-size="14.8" letter-spacing="0.4">LANGUAGES</tspan><tspan dx="9">  Python · Java · C/C++ · TypeScript · SQL</tspan></text>
       <text x="252" y="191"><tspan fill="#d2a8ff" font-size="14.8" letter-spacing="0.4">WEB / BACKEND</tspan><tspan dx="9">  React · Tailwind · Node.js · Express · Spring Boot · FastAPI</tspan></text>
-      <text x="252" y="209"><tspan fill="#d2a8ff" font-size="14.8" letter-spacing="0.4">STROAGE / DB</tspan><tspan dx="9">  PostgreSQL · MySQL · MongoDB · Redis · Prisma · S3</tspan></text>
+      <text x="252" y="209"><tspan fill="#d2a8ff" font-size="14.8" letter-spacing="0.4">STORAGE / DB</tspan><tspan dx="9">  PostgreSQL · MySQL · MongoDB · Redis · Prisma · S3</tspan></text>
       <text x="252" y="227"><tspan fill="#d2a8ff" font-size="14.8" letter-spacing="0.4">DATA / SYSTEMS</tspan><tspan dx="9">  Kafka · RabbitMQ · gRPC · ETL · Data Pipelines · Async</tspan></text>
       <text x="252" y="245"><tspan fill="#d2a8ff" font-size="14.8" letter-spacing="0.4">AI / AGENTS</tspan><tspan dx="9">  PyTorch · Hugging Face · LangGraph · CrewAI · OpenAI API · RAG</tspan></text>
       <text x="252" y="263"><tspan fill="#d2a8ff" font-size="14.8" letter-spacing="0.4">AUTOMATION</tspan><tspan dx="9">  OpenClaw · Hermes Agent · n8n · Make · Zapier</tspan></text>

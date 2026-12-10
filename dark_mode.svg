@@ -331,7 +331,7 @@
     <g font-size="16.6" word-spacing="1.8" fill="#c9d1d9">
       <text x="252" y="542"><tspan fill="#d2a8ff">ENGINEERING</tspan><tspan dx="9">  Distributed Systems · Systems Programming · Full Stack</tspan></text>
       <text x="252" y="565"><tspan fill="#d2a8ff">AI &amp; DATA</tspan><tspan dx="9">  AI Engineering · Machine Learning · Data Engineering</tspan></text>
-      <text x="252" y="588"><tspan fill="#d2a8ff">QUANT &amp; BUILDING</tspan><tspan dx="9">  Quant Finance · HFT · Product Development</tspan></text>
+      <text x="252" y="588"><tspan fill="#d2a8ff">QUANT &amp; BUILDING</tspan><tspan dx="9">  Quant Finance · Market Maker · Product Development</tspan></text>
     </g>
     <!-- Contact: directly follows Focus Areas -->
     <text x="252" y="635" font-size="18.5" fill="#79c0ff" letter-spacing="1.22">CONTACT</text>

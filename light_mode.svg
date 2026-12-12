@@ -306,7 +306,7 @@
     <text x="252" y="148" font-size="18.5" fill="#245a9b" letter-spacing="1.22">TECH STACK &amp; TOOLING</text>
     <line x1="252" y1="157" x2="1125" y2="157" stroke="#cbd4df" stroke-width="1"/>
     <g font-size="16.2" word-spacing="1.6" font-weight="normal" fill="#1c2733" letter-spacing="0.05">
-      <text x="252" y="173"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">LANGUAGES</tspan><tspan dx="9">  Python · Java · C/C++ · Go Lang · JavaScript · TypeScript · SQL</tspan></text>
+      <text x="252" y="173"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">LANGUAGES</tspan><tspan dx="9">  Python · Java · C/C++ · Golang · JavaScript · TypeScript · SQL</tspan></text>
       <text x="252" y="191"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">WEB / BACKEND</tspan><tspan dx="9">  React · Tailwind · Node.js · Express · Spring Boot · FastAPI</tspan></text>
       <text x="252" y="209"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">DATABASES</tspan><tspan dx="9">  PostgreSQL · MySQL · MongoDB · Redis · Prisma</tspan></text>
       <text x="252" y="227"><tspan fill="#b45f19" font-size="14.8" letter-spacing="0.4">DATA / SYSTEMS</tspan><tspan dx="9">  Kafka · RabbitMQ · gRPC · ETL · Data Pipelines · Async</tspan></text>

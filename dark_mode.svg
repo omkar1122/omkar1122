@@ -295,7 +295,7 @@
 
     <!-- Introduction -->
     <text x="252" y="59.89" font-size="16.5" fill="#79c0ff" letter-spacing="1.22">INTRODUCTION</text>
-    <line x1="252" y1="75" x2="1125" y2="75" stroke="#30363d" stroke-width="1"/>
+    <line x1="252" y1="75" x2="1125" y2="75" stroke="#30363d" stroke-width="5"/>
     <g font-size="17.0" word-spacing="1.8" fill="#c9d1d9">
       <text x="252" y="88.14">I enjoy understanding how technology works beneath the surface—and building</text>
       <text x="252" y="106.22">useful things with what I learn. Currently studying CS at BITS Pilani.</text>
